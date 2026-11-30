@@ -1883,6 +1883,18 @@
       "conference_dates": "July 20 - July 23, 2026",
       "cfp_url": "https://satisfiability.org/SAT26/",
       "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2027,
+      "abstract_deadline": "2027-02-15 23:59:59",
+      "paper_deadline": "2027-02-22 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Barcelona, Spain",
+      "conference_dates": "July 5-9, 2027",
+      "cfp_url": "https://satisfiability.org/SAT27/",
+      "source": "ccf"
     }
   ],
   "1251": [
@@ -3757,6 +3769,18 @@
       "conference_dates": "April 30 - May 2, 2025",
       "cfp_url": "https://www2025.thewebconf.org/",
       "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": "2024-10-08 12:00:00",
+      "paper_deadline": "2024-10-15 12:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Sydney, New South Wales, Australia",
+      "conference_dates": "Apr 28 2025",
+      "cfp_url": "https://www2025.thewebconf.org/",
+      "source": "openreview"
     },
     {
       "cycle": null,
@@ -11102,7 +11126,7 @@
       "notification_date": null,
       "timezone": "AoE",
       "location": "Tokyo, Japan",
-      "conference_dates": "TBA",
+      "conference_dates": "September 13-17",
       "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
       "source": "sec-deadlines"
     },
@@ -11126,7 +11150,7 @@
       "notification_date": null,
       "timezone": "AoE",
       "location": "Tokyo, Japan",
-      "conference_dates": "TBA",
+      "conference_dates": "September 13-17",
       "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
       "source": "sec-deadlines"
     },
@@ -11150,7 +11174,7 @@
       "notification_date": null,
       "timezone": "AoE",
       "location": "Tokyo, Japan",
-      "conference_dates": "TBA",
+      "conference_dates": "September 13-17",
       "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
       "source": "sec-deadlines"
     },
@@ -14107,6 +14131,18 @@
       "source": "ccf"
     },
     {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": "2024-10-04 12:15:00",
+      "paper_deadline": "2024-10-11 12:15:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Mai Khao, Thailand",
+      "conference_dates": "May 03 2025",
+      "cfp_url": "https://aistats.org/aistats2025",
+      "source": "openreview"
+    },
+    {
       "cycle": "1st Round",
       "year": 2025,
       "abstract_deadline": null,
@@ -14267,6 +14303,18 @@
       "conference_dates": "November 9-14, 2025",
       "cfp_url": "https://icaps25.icaps-conference.org/",
       "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": "2024-10-26 11:59:00",
+      "paper_deadline": "2024-11-02 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Melbourne, Australia",
+      "conference_dates": "Nov 09 2025",
+      "cfp_url": "https://icaps25.icaps-conference.org/",
+      "source": "openreview"
     },
     {
       "cycle": null,
@@ -15359,6 +15407,20 @@
       "source": "openreview"
     }
   ],
+  "or-agents4science": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-09-17 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "",
+      "conference_dates": "Oct 22 2025",
+      "cfp_url": "https://agents4science.stanford.edu/",
+      "source": "openreview"
+    }
+  ],
   "or-agile": [
     {
       "cycle": null,
@@ -15789,6 +15851,18 @@
       "conference_dates": "Jun 25 2025",
       "cfp_url": "https://www.chilconference.org/",
       "source": "openreview"
+    },
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-02-06 04:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Seattle, Washington, United States",
+      "conference_dates": "Jun 28 2026",
+      "cfp_url": "https://www.chilconference.org/",
+      "source": "openreview"
     }
   ],
   "or-cied": [
@@ -16005,6 +16079,20 @@
       "source": "openreview"
     }
   ],
+  "or-cvis": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-11-22 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "",
+      "conference_dates": "Dec 15 2025",
+      "cfp_url": "https://uwcvis.github.io/cvis2025/",
+      "source": "openreview"
+    }
+  ],
   "or-deeplearningindabacom": [
     {
       "cycle": null,
@@ -16129,19 +16217,21 @@
       "source": "openreview"
     }
   ],
-  "or-eurobioc": [
+  "or-ett": [
     {
       "cycle": null,
       "year": 2025,
       "abstract_deadline": null,
-      "paper_deadline": "2025-04-25 14:10:00",
+      "paper_deadline": "2025-02-10 22:00:00",
       "notification_date": null,
       "timezone": "UTC",
-      "location": "Barcelona, Spain",
-      "conference_dates": "Sep 17 2025",
-      "cfp_url": "https://eurobioc2025.bioconductor.org/",
+      "location": "Max-Planck Institute for Evolutionary Anthropology, Leipzig, Germany",
+      "conference_dates": "Jun 03 2025",
+      "cfp_url": "https://www.eva.mpg.de/linguistic-and-cultural-evolution/events/2025-emerging-topics-in-typology/",
       "source": "openreview"
-    },
+    }
+  ],
+  "or-eurobioc": [
     {
       "cycle": null,
       "year": 2026,
@@ -16278,20 +16368,6 @@
       "location": "Cold Spring Harbor Laboratory, New York, United States",
       "conference_dates": "Jun 23 2025",
       "cfp_url": "https://gbcc2025.org/",
-      "source": "openreview"
-    }
-  ],
-  "or-giscience": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-02-17 12:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Christchurch, New Zealand",
-      "conference_dates": "Aug 26 2025",
-      "cfp_url": "https://giscience2025.org/",
       "source": "openreview"
     }
   ],
@@ -16509,6 +16585,18 @@
       "conference_dates": "Dec 01 2024",
       "cfp_url": "https://conference.cs.cityu.edu.hk/icicip/",
       "source": "openreview"
+    },
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": "2025-12-11 09:59:00",
+      "paper_deadline": "2026-01-25 20:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Chiang Mai,Thailand",
+      "conference_dates": "Feb 21 2026",
+      "cfp_url": "https://conference.cs.cityu.edu.hk/icicip/",
+      "source": "openreview"
     }
   ],
   "or-icim": [
@@ -16647,6 +16735,20 @@
       "source": "openreview"
     }
   ],
+  "or-idrim": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-03-15 23:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Vathi, Samos, Greece",
+      "conference_dates": "Sep 28 2025",
+      "cfp_url": "https://idrim2025.com/",
+      "source": "openreview"
+    }
+  ],
   "or-ifetc": [
     {
       "cycle": null,
@@ -16714,6 +16816,20 @@
       "location": "University of Hertfordshire, Hatfield, United Kingdom",
       "conference_dates": "Sep 08 2025",
       "cfp_url": "https://imol2025.github.io/",
+      "source": "openreview"
+    }
+  ],
+  "or-inbixicoblet": [
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": "2026-07-15 00:00:00",
+      "paper_deadline": "2026-08-15 00:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Ahmedabad",
+      "conference_dates": "Sep 29 2026",
+      "cfp_url": "https://bioclues.org/events/inbix/",
       "source": "openreview"
     }
   ],
@@ -16876,20 +16992,6 @@
       "location": "Universit\u00e9 Paris-Saclay",
       "conference_dates": "Oct 09 2026",
       "cfp_url": "https://www.jita.universite-paris-saclay.fr/",
-      "source": "openreview"
-    }
-  ],
-  "or-jne": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-31 23:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Valpara\u00edso, Chile",
-      "conference_dates": "Oct 20 2026",
-      "cfp_url": "https://soche.cl/xlviii-jornadas-nacionales-de-estadistica-2026/",
       "source": "openreview"
     }
   ],
@@ -17341,6 +17443,20 @@
       "source": "openreview"
     }
   ],
+  "or-neureason": [
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-03-01 00:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Department of Computer Science and Technology, the University of Cambridge",
+      "conference_dates": "Mar 23 2026",
+      "cfp_url": "https://neurmad.github.io/",
+      "source": "openreview"
+    }
+  ],
   "or-neuroinformatics": [
     {
       "cycle": null,
@@ -17632,6 +17748,18 @@
   "or-rlc": [
     {
       "cycle": null,
+      "year": 2025,
+      "abstract_deadline": "2025-02-22 11:59:00",
+      "paper_deadline": "2025-03-01 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Edmonton, Alberta, Canada",
+      "conference_dates": "Aug 05 2025",
+      "cfp_url": "https://rl-conference.cc/",
+      "source": "openreview"
+    },
+    {
+      "cycle": null,
       "year": 2026,
       "abstract_deadline": "2026-03-06 12:00:00",
       "paper_deadline": "2026-03-06 12:00:00",
@@ -17722,20 +17850,6 @@
       "location": "Marrakech, Morocco",
       "conference_dates": "Jan 29 2026",
       "cfp_url": "https://sadasc.com/",
-      "source": "openreview"
-    }
-  ],
-  "or-saf": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-01-30 11:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Online",
-      "conference_dates": "Mar 14 2026",
-      "cfp_url": "https://spaceai.org.uk/",
       "source": "openreview"
     }
   ],
@@ -17947,6 +18061,20 @@
       "source": "openreview"
     }
   ],
+  "or-staix": [
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-05-12 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Cambridge, Massachusetts, United States",
+      "conference_dates": "Aug 01 2026",
+      "cfp_url": "https://statsupai.org/STAIX2026/",
+      "source": "openreview"
+    }
+  ],
   "or-starsem": [
     {
       "cycle": null,
@@ -17986,18 +18114,6 @@
     }
   ],
   "or-sub": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-03-11 12:01:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Frankfurt, Germany",
-      "conference_dates": "Sep 23 2025",
-      "cfp_url": "https://vicom.info/sub30/",
-      "source": "openreview"
-    },
     {
       "cycle": null,
       "year": 2026,
@@ -18203,17 +18319,17 @@
       "source": "openreview"
     }
   ],
-  "or-var4lcr": [
+  "or-wafl": [
     {
       "cycle": null,
-      "year": 2025,
+      "year": 2026,
       "abstract_deadline": null,
-      "paper_deadline": "2025-02-21 23:59:00",
+      "paper_deadline": "2026-02-14 23:59:00",
       "notification_date": null,
       "timezone": "UTC",
-      "location": "Louvain-la-Neuve, Belgium",
-      "conference_dates": "Jul 07 2025",
-      "cfp_url": "https://uclouvain.be/en/research-institutes/ilc/cecl/register-and-task-variation-in-learner-corpus-research.html",
+      "location": "Berlin, Germany",
+      "conference_dates": "Jun 30 2026",
+      "cfp_url": "https://sites.google.com/view/wafl19",
       "source": "openreview"
     }
   ],
@@ -20573,18 +20689,6 @@
       "source": "ccf"
     },
     {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": "2026-01-24 11:59:00",
-      "paper_deadline": "2026-01-31 11:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Sydney, Australia",
-      "conference_dates": "Jul 13 2026",
-      "cfp_url": "https://roboticsconference.org/",
-      "source": "openreview"
-    },
-    {
       "cycle": "Stage 1: initial 6-page extended abstract submission",
       "year": 2027,
       "abstract_deadline": null,
@@ -20746,7 +20850,7 @@
       "notification_date": null,
       "timezone": "AoE",
       "location": "Reykjavik, Iceland",
-      "conference_dates": "TBD",
+      "conference_dates": "May 3\u20136",
       "cfp_url": "https://satml.org/",
       "source": "sec-deadlines"
     },
