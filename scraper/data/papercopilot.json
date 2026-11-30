@@ -1742,11 +1742,12 @@
   {
    "year": 2026,
    "tiers": {
-    "Poster": 5383,
-    "Spotlight": 213,
-    "Oral": 85
+    "Poster": 7492,
+    "Spotlight": 291,
+    "Oral": 113,
+    "Reject": 294
    },
-   "accepted": 5681
+   "accepted": 7896
   }
  ],
  "rss": [
