@@ -502,6 +502,24 @@
     "emerging": true
   },
   {
+    "id": "or-apsda",
+    "title": "Actual Problems in Semantic Data Analysis",
+    "acronym": "APSDA",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://semantic-actual.ru/",
+    "evidence": [
+      "openreview-verified:semantic-actual.ru/APSDA/2027/Conference",
+      "openreview-year:semantic-actual.ru/APSDA/2027/Conference",
+      "openreview:semantic-actual.ru/APSDA/2027/Conference"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-arabicnlp",
     "title": "ArabicNLP",
     "acronym": "ArabicNLP",
