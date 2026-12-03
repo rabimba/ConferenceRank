@@ -1,4 +1,5 @@
 {
+  "dblp-ftc": "feed-curated:ccf",
   "or-3dv": "openreview-verified:3DV/2026/Conference",
   "or-aaclijcnlp": "openreview-verified:aclweb.org/AACL-IJCNLP/2026/Conference",
   "or-acs": "openreview-verified:cogsys.org/ACS/2025/Conference",
@@ -46,6 +47,7 @@
   "or-ccl": "openreview-verified:cips-cl.org/CCL/2025/Conference",
   "or-ccmt": "openreview-verified:cipsc.org.cn/CCMT/2025/Conference",
   "or-ccsda": "openreview-verified:semantic-actual.ru/CCSDA/2026/Conference",
+  "or-cec": "openreview-verified:acmsonline.org/ACMS/CEC/2026/Conference",
   "or-chil": "openreview-verified:chilconference.org/CHIL/2026/Conference",
   "or-cied": "openreview-verified:IPN.mx/CIED/2026/Conference",
   "or-ciet": "openreview-verified:UCM.es/CIET/2025/Conference",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "dblp-ftc",
+    "title": "Future Technologies Conference",
+    "acronym": "FTC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/ftc",
+    "website": "https://saiconference.com/FTC",
+    "evidence": [
+      "ccf:FTC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-3dv",
     "title": "3DV",
     "acronym": "3DV",
@@ -878,6 +895,24 @@
     "emerging": true
   },
   {
+    "id": "or-cec",
+    "title": "Christian Engineering Conference (CEC) 2026",
+    "acronym": "CEC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://acmsonline.org/2026-acms-conference-calvin/",
+    "evidence": [
+      "openreview-verified:acmsonline.org/ACMS/CEC/2026/Conference",
+      "openreview-year:acmsonline.org/ACMS/CEC/2026/Conference",
+      "openreview:acmsonline.org/ACMS/CEC/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-chil",
     "title": "Conference on Health, Inference, and Learning",
     "acronym": "CHIL",
@@ -1160,8 +1195,10 @@
       "openreview-verified:computerrobotvision.org/CRV/2026/Conference",
       "openreview-year:computerrobotvision.org/CRV/2025/Conference",
       "openreview-year:computerrobotvision.org/CRV/2026/Conference",
+      "openreview-year:computerrobotvision.org/CRV/2027/Conference",
       "openreview:computerrobotvision.org/CRV/2025/Conference",
-      "openreview:computerrobotvision.org/CRV/2026/Conference"
+      "openreview:computerrobotvision.org/CRV/2026/Conference",
+      "openreview:computerrobotvision.org/CRV/2027/Conference"
     ],
     "emerging": true
   },
@@ -2436,6 +2473,26 @@
       "openreview-verified:ICPL/2026/Conference",
       "openreview-year:ICPL/2026/Conference",
       "openreview:ICPL/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "or-icsc",
+    "title": "ICSC",
+    "acronym": "ICSC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": null,
+    "evidence": [
+      "openreview-verified:icsc-conf.github.io/ICSC/2025/Conference",
+      "openreview-year:icsc-conf.github.io/ICSC/2025/Conference",
+      "openreview-year:icsc-conf.github.io/ICSC/2026/Conference",
+      "openreview:icsc-conf.github.io/ICSC/2025/Conference",
+      "openreview:icsc-conf.github.io/ICSC/2026/Conference"
     ],
     "emerging": true
   },
@@ -4208,6 +4265,28 @@
       "openreview-verified:RSLA/2026/Conference",
       "openreview-year:RSLA/2026/Conference",
       "openreview:RSLA/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "or-rss",
+    "title": "RSS",
+    "acronym": "RSS",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": null,
+    "evidence": [
+      "openreview-verified:roboticsfoundation.org/RSS/2026/Conference",
+      "openreview-year:roboticsfoundation.org/RSS/2025/Conference",
+      "openreview-year:roboticsfoundation.org/RSS/2026/Conference",
+      "openreview-year:roboticsfoundation.org/RSS/2027/Conference",
+      "openreview:roboticsfoundation.org/RSS/2025/Conference",
+      "openreview:roboticsfoundation.org/RSS/2026/Conference",
+      "openreview:roboticsfoundation.org/RSS/2027/Conference"
     ],
     "emerging": true
   },
@@ -7265,7 +7344,8 @@
     "website": "https://wicon.eai-conferences.org/2025/",
     "evidence": [
       "ccf:WiCON",
-      "feed-curated:ccf"
+      "feed-curated:ccf",
+      "sec-deadlines:WICON"
     ],
     "emerging": true
   },
