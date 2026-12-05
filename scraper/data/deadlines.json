@@ -313,84 +313,6 @@
       "conference_dates": "October 27-30, 2026",
       "cfp_url": "https://sulab-sever.u-aizu.ac.jp/icics2026/cfp.html",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-28 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Chengdu, China",
-      "conference_dates": "October 27-30",
-      "cfp_url": "https://icics2027.github.io/ICICS-bot/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-05-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Chengdu, China",
-      "conference_dates": "October 27-30",
-      "cfp_url": "https://icics2027.github.io/ICICS-bot/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "1076": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-16 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "July 20-22",
-      "cfp_url": "https://secrypt.scitevents.org",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-25 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "July 20-22",
-      "cfp_url": "https://secrypt.scitevents.org",
-      "source": "sec-deadlines"
-    }
-  ],
-  "1081": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "CMI Chennai, India",
-      "conference_dates": "December 16-20",
-      "cfp_url": "https://iciss.in/cfp/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "1083": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-07 23:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Bucharest, Romania",
-      "conference_dates": "November 12-13",
-      "cfp_url": "https://secitc.eu/",
-      "source": "sec-deadlines"
     }
   ],
   "1090": [
@@ -404,18 +326,6 @@
       "location": "Melbourne, Australia",
       "conference_dates": "Nov 10 2025",
       "cfp_url": "https://sites.google.com/view/cpaior2025/home",
-      "source": "openreview"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": "2025-12-03 11:59:00",
-      "paper_deadline": "2025-12-11 11:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Rabat, Morocco",
-      "conference_dates": "May 26 2026",
-      "cfp_url": "https://sites.google.com/view/cpaior2026/home",
       "source": "openreview"
     }
   ],
@@ -1010,18 +920,6 @@
       "cycle": null,
       "year": 2026,
       "abstract_deadline": null,
-      "paper_deadline": "2026-05-26 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Los Angeles, CA, USA",
-      "conference_dates": "Dec 7-11",
-      "cfp_url": "https://www.acsac.org/2026/submissions/papers/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
       "paper_deadline": "2026-05-26 23:59:59",
       "notification_date": null,
       "timezone": "UTC-12",
@@ -1107,20 +1005,6 @@
       "source": "ccf"
     }
   ],
-  "1182": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Queenstown, New Zealand",
-      "conference_dates": "September 24-26",
-      "cfp_url": "https://provsec-2026.github.io/Provsec2026-base/",
-      "source": "sec-deadlines"
-    }
-  ],
   "1185": [
     {
       "cycle": null,
@@ -1145,20 +1029,6 @@
       "conference_dates": "July 22-25, 2026",
       "cfp_url": "https://qrs26.techconf.org/",
       "source": "ccf"
-    }
-  ],
-  "1193": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rabat, Morocco",
-      "conference_dates": "November 25-27",
-      "cfp_url": "https://sites.google.com/view/crisis26",
-      "source": "sec-deadlines"
     }
   ],
   "1198": [
@@ -1199,18 +1069,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hefei, China",
-      "conference_dates": "October 15-18",
-      "cfp_url": "https://securecomm.eai-conferences.org/2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Full Paper Submission deadline (Cycle 1)",
       "year": 2027,
       "abstract_deadline": null,
@@ -1221,18 +1079,6 @@
       "conference_dates": "October 15-18, 2027",
       "cfp_url": "https://securecomm.eai-conferences.org/2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hefei, China",
-      "conference_dates": "October 15-18",
-      "cfp_url": "https://securecomm.eai-conferences.org/2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Full Paper Submission deadline (Cycle 2)",
@@ -1371,26 +1217,26 @@
     {
       "cycle": "Cycle 1",
       "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-15 23:59",
+      "abstract_deadline": "2027-01-11 23:59:59",
+      "paper_deadline": "2027-01-15 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
-      "location": "Atlanta, GA, USA",
-      "conference_dates": "October 11-15",
+      "location": "Atlanta, USA",
+      "conference_dates": "October 11-15, 2027",
       "cfp_url": "https://www.sigsac.org/ccs/CCS2027/",
-      "source": "sec-deadlines"
+      "source": "ccf"
     },
     {
       "cycle": "Cycle 2",
       "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-04-19 23:59",
+      "abstract_deadline": "2027-04-12 23:59:59",
+      "paper_deadline": "2027-04-19 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
-      "location": "Atlanta, GA, USA",
-      "conference_dates": "October 11-15",
+      "location": "Atlanta, USA",
+      "conference_dates": "October 11-15, 2027",
       "cfp_url": "https://www.sigsac.org/ccs/CCS2027/",
-      "source": "sec-deadlines"
+      "source": "ccf"
     }
   ],
   "120": [
@@ -1529,30 +1375,6 @@
       "conference_dates": "April 25-May 01, 2027",
       "cfp_url": "https://conf.researchr.org/home/icse-2027",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Shenzhen, China",
-      "conference_dates": "July 12 - 16",
-      "cfp_url": "https://conf.researchr.org/home/fse-2027",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2028,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-07-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hawaii, USA",
-      "conference_dates": "April 29 - May 7",
-      "cfp_url": "https://conf.researchr.org/home/icse-2028",
-      "source": "sec-deadlines"
     }
   ],
   "1212": [
@@ -1736,18 +1558,6 @@
       "cycle": null,
       "year": 2027,
       "abstract_deadline": null,
-      "paper_deadline": "2026-09-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Eindhoven, Netherlands",
-      "conference_dates": "April 11-15",
-      "cfp_url": "https://eurocrypt.iacr.org/2027/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
       "paper_deadline": "2026-09-17 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
@@ -1781,18 +1591,6 @@
       "conference_dates": "December 7-11, 2026",
       "cfp_url": "https://asiacrypt.iacr.org/2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-22 12:00",
-      "notification_date": null,
-      "timezone": "Etc/GMT",
-      "location": "Hong Kong, China",
-      "conference_dates": "December 7-11",
-      "cfp_url": "https://asiacrypt.iacr.org/2026/",
-      "source": "sec-deadlines"
     }
   ],
   "1244": [
@@ -1895,20 +1693,6 @@
       "conference_dates": "November 02-04, 2026",
       "cfp_url": "https://ictai.computer.org/2026/",
       "source": "ccf"
-    }
-  ],
-  "1253": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/trustbus",
-      "source": "sec-deadlines"
     }
   ],
   "1254": [
@@ -2371,20 +2155,6 @@
       "source": "ccf"
     }
   ],
-  "127": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-04-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Sheffield, UK",
-      "conference_dates": "August 25-27",
-      "cfp_url": "https://pstnet.ca/pst2027",
-      "source": "sec-deadlines"
-    }
-  ],
   "1271": [
     {
       "cycle": null,
@@ -2435,18 +2205,6 @@
       "conference_dates": "May 25-28, 2026",
       "cfp_url": "https://pkc.iacr.org/2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-16 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Taipei, Taiwan",
-      "conference_dates": "March 1-4",
-      "cfp_url": "https://pkc.iacr.org/2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -2839,30 +2597,6 @@
       "conference_dates": "August 26-28, 2026",
       "cfp_url": "https://sacworkshop.org/SAC26/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Victoria, British Columbia, Canada",
-      "conference_dates": "August 23-27",
-      "cfp_url": "https://sacworkshop.org/SAC27/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Victoria, British Columbia, Canada",
-      "conference_dates": "August 23-27",
-      "cfp_url": "https://sacworkshop.org/SAC27/",
-      "source": "sec-deadlines"
     }
   ],
   "1386": [
@@ -2903,20 +2637,6 @@
       "source": "ccf"
     }
   ],
-  "1388": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Gatineau, Canada",
-      "conference_dates": "October 13-16",
-      "cfp_url": "https://fps2026.uqo.ca/",
-      "source": "sec-deadlines"
-    }
-  ],
   "1390": [
     {
       "cycle": null,
@@ -2955,18 +2675,6 @@
       "conference_dates": "October 20-22, 2025",
       "cfp_url": "https://raid2025.github.io/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-16 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Lancaster, UK",
-      "conference_dates": "October 11-14",
-      "cfp_url": "https://raid2026.org",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -3031,18 +2739,6 @@
       "conference_dates": "October 7-9, 2026",
       "cfp_url": "https://conf.researchr.org/home/issta-2026",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Singapore",
-      "conference_dates": "September 7 - 10",
-      "cfp_url": "https://conf.researchr.org/home/issta-2027",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -3543,18 +3239,6 @@
     {
       "cycle": null,
       "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/iwsma",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
       "abstract_deadline": "2026-05-18 23:59:59",
       "paper_deadline": "2026-05-18 23:59:59",
       "notification_date": null,
@@ -3627,20 +3311,6 @@
       "source": "ccf"
     }
   ],
-  "1514": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-24 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Waterloo, Canada",
-      "conference_dates": "May 12-14",
-      "cfp_url": "https://pqcrypto2027.ca/",
-      "source": "sec-deadlines"
-    }
-  ],
   "1521": [
     {
       "cycle": "Regular research papers; abstract submission is optional",
@@ -3679,46 +3349,6 @@
       "source": "ccf"
     }
   ],
-  "1525": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-01-19 23:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Canterbury, UK",
-      "conference_dates": "April 7",
-      "cfp_url": "https://cyber.kent.ac.uk/events/AI-SS2026/index.html",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Tokyo, JP",
-      "conference_dates": "November 24-26",
-      "cfp_url": "https://www.iwsec.org/2026/index.html",
-      "source": "sec-deadlines"
-    }
-  ],
-  "1540": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/sccs",
-      "source": "sec-deadlines"
-    }
-  ],
   "1548": [
     {
       "cycle": null,
@@ -3755,18 +3385,6 @@
       "conference_dates": "July 1-3, 2026",
       "cfp_url": "https://www2026.thewebconf.org/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-25 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Dublin, Ireland",
-      "conference_dates": "May 10-14",
-      "cfp_url": "https://acmweb2027.org/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -3831,18 +3449,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Atlanta, GA, USA",
-      "conference_dates": "October 25-29",
-      "cfp_url": "https://conferences.sigcomm.org/imc/2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Cycle 1; rebuttal period January 26-February 2, 2027",
       "year": 2027,
       "abstract_deadline": "2026-11-10 23:59:59",
@@ -3853,18 +3459,6 @@
       "conference_dates": "Oct 25-29, 2027",
       "cfp_url": "https://conferences.sigcomm.org/imc/2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-04-07 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Atlanta, GA, USA",
-      "conference_dates": "October 25-29",
-      "cfp_url": "https://conferences.sigcomm.org/imc/2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Cycle 2",
@@ -4105,18 +3699,6 @@
       "conference_dates": "August 24-27, 2025",
       "cfp_url": "https://www.nspw.org/2025",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Victoria, Canada",
-      "conference_dates": "September 27 - 30",
-      "cfp_url": "https://www.nspw.org/2026/cfp",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -4433,18 +4015,6 @@
       "conference_dates": "March 23-25, 2026",
       "cfp_url": "https://pam2026.at/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-06 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Virtual",
-      "conference_dates": "March 22-24",
-      "cfp_url": "https://pam2027.furg.br/",
-      "source": "sec-deadlines"
     }
   ],
   "1691": [
@@ -4601,18 +4171,6 @@
       "source": "ccf"
     },
     {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-22 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Francisco, CA, USA",
-      "conference_dates": "April 5-8",
-      "cfp_url": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Paper submission deadline",
       "year": 2027,
       "abstract_deadline": null,
@@ -4689,30 +4247,6 @@
       "conference_dates": "October 19-22, 2025",
       "cfp_url": "https://inscrypt2025.xidian.edu.cn/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hong Kong SAR, China",
-      "conference_dates": "November 7-9",
-      "cfp_url": "https://inscrypt2026.comp.polyu.edu.hk/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-06-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hong Kong SAR, China",
-      "conference_dates": "November 7-9",
-      "cfp_url": "https://inscrypt2026.comp.polyu.edu.hk/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "1st Round",
@@ -4829,18 +4363,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-04 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Durham, England, United Kingdom",
-      "conference_dates": "July 19-21",
-      "cfp_url": "https://www.sacmat.org/2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "First Cycle",
       "year": 2027,
       "abstract_deadline": null,
@@ -4851,18 +4373,6 @@
       "conference_dates": "July 19-21, 2027",
       "cfp_url": "https://www.sacmat.org/2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-12 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Durham, England, United Kingdom",
-      "conference_dates": "July 19-21",
-      "cfp_url": "https://www.sacmat.org/2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Second Cycle",
@@ -5065,44 +4575,6 @@
       "source": "ccf"
     }
   ],
-  "1794": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Gothenburg, Sweden",
-      "conference_dates": "October 9-11",
-      "cfp_url": "https://sss2026.conf.lip6.fr/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Gothenburg, Sweden",
-      "conference_dates": "October 9-11",
-      "cfp_url": "https://sss2026.conf.lip6.fr/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 3",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Gothenburg, Sweden",
-      "conference_dates": "October 9-11",
-      "cfp_url": "https://sss2026.conf.lip6.fr/",
-      "source": "sec-deadlines"
-    }
-  ],
   "18": [
     {
       "cycle": "Round 1",
@@ -5194,18 +4666,6 @@
       "cycle": null,
       "year": 2026,
       "abstract_deadline": null,
-      "paper_deadline": "2026-05-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "New York City, USA",
-      "conference_dates": "November 10-13",
-      "cfp_url": "https://tcc.iacr.org/2026/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
       "paper_deadline": "2026-05-19 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
@@ -5263,20 +4723,6 @@
       "conference_dates": "October 11-15, 2026",
       "cfp_url": "https://www.ubicomp.org/ubicomp-iswc-2026",
       "source": "ccf"
-    }
-  ],
-  "1837": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Montreal, Canada",
-      "conference_dates": "May 20",
-      "cfp_url": "https://usablesec.github.io/usec27/cfp.html",
-      "source": "sec-deadlines"
     }
   ],
   "1838": [
@@ -5429,18 +4875,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-06 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Seoul, Republic of Korea",
-      "conference_dates": "March 22-26",
-      "cfp_url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Summer; author rebuttal date tentative; decision is final major-revision notification",
       "year": 2027,
       "abstract_deadline": null,
@@ -5451,18 +4885,6 @@
       "conference_dates": "March 22 - March 26, 2027",
       "cfp_url": "https://www.ndss-symposium.org/ndss2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Seoul, Republic of Korea",
-      "conference_dates": "March 22-26",
-      "cfp_url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Fall; decision is final major-revision notification",
@@ -5527,18 +4949,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-25 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 11-13",
-      "cfp_url": "https://www.usenix.org/conference/usenixsecurity27",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Cycle 1 Deadline",
       "year": 2027,
       "abstract_deadline": "2026-08-18 23:59:59",
@@ -5549,18 +4959,6 @@
       "conference_dates": "August 11-13, 2027",
       "cfp_url": "https://www.usenix.org/conference/usenixsecurity27",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-26 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 11-13",
-      "cfp_url": "https://www.usenix.org/conference/usenixsecurity27",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Cycle 2 Deadline",
@@ -6431,20 +5829,6 @@
       "source": "ccf"
     }
   ],
-  "2067": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-03-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Arlington, Virginia, USA",
-      "conference_dates": "July 28-30",
-      "cfp_url": "https://dbsec2026.gmu.edu/",
-      "source": "sec-deadlines"
-    }
-  ],
   "2074": [
     {
       "cycle": null,
@@ -6481,20 +5865,6 @@
       "conference_dates": "May 24 - 27, 2027",
       "cfp_url": "https://infocom2027.ieee-infocom.org/",
       "source": "ccf"
-    }
-  ],
-  "2084": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/iwcc",
-      "source": "sec-deadlines"
     }
   ],
   "2098": [
@@ -6587,18 +5957,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Melbourne, Australia",
-      "conference_dates": "July 7-10",
-      "cfp_url": "https://acisp.org/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "1st round Deadline",
       "year": 2027,
       "abstract_deadline": null,
@@ -6609,18 +5967,6 @@
       "conference_dates": "July 7-10, 2027",
       "cfp_url": "https://acisp.org/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Melbourne, Australia",
-      "conference_dates": "July 7-10",
-      "cfp_url": "https://acisp.org/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "2nd round Deadline",
@@ -6647,18 +5993,6 @@
       "conference_dates": "August 11-12, 2025",
       "cfp_url": "https://www.usenix.org/conference/soups2025",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hannover, Germany",
-      "conference_dates": "August 23-26",
-      "cfp_url": "https://soups.page/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -6887,18 +6221,6 @@
     {
       "cycle": null,
       "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Madrid, Spain",
-      "conference_dates": "July 5 - 9",
-      "cfp_url": "https://eurosp2027.ieee-security.org/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
       "abstract_deadline": "2026-11-25 23:59:59",
       "paper_deadline": "2026-12-02 23:59:59",
       "notification_date": null,
@@ -7014,6 +6336,18 @@
     },
     {
       "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-04-25 12:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Padua, Italy",
+      "conference_dates": "Jul 18 2025",
+      "cfp_url": "https://ictir2025.cs.umass.edu",
+      "source": "openreview"
+    },
+    {
+      "cycle": null,
       "year": 2026,
       "abstract_deadline": null,
       "paper_deadline": "2026-04-16 23:59:59",
@@ -7023,18 +6357,6 @@
       "conference_dates": "July 25, 2026",
       "cfp_url": "https://sigir-ictir.github.io/ictir2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-17 12:10:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Melbourne, Australia",
-      "conference_dates": "Jul 25 2026",
-      "cfp_url": "https://sigir-ictir.github.io/ictir2026/",
-      "source": "openreview"
     }
   ],
   "2216": [
@@ -7152,18 +6474,6 @@
       "location": "",
       "conference_dates": "Oct 09 2025",
       "cfp_url": "https://dsaa.ieee.org/2025/",
-      "source": "openreview"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-01 23:58:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "New Delhi, India",
-      "conference_dates": "Oct 06 2026",
-      "cfp_url": "https://dsaa2026.dsaa.co/",
       "source": "openreview"
     }
   ],
@@ -7621,30 +6931,6 @@
       "conference_dates": "June 30 - July 2, 2026",
       "cfp_url": "https://wisec26.events.cispa.de/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Singapore",
-      "conference_dates": "June 29 - July 2",
-      "cfp_url": "https://ntu-dtc.github.io/wisec2027/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Singapore",
-      "conference_dates": "June 29 - July 2",
-      "cfp_url": "https://ntu-dtc.github.io/wisec2027/",
-      "source": "sec-deadlines"
     }
   ],
   "2314": [
@@ -7867,18 +7153,6 @@
     {
       "cycle": null,
       "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "London, UK",
-      "conference_dates": "October 6\u20139",
-      "cfp_url": "https://aft.ifca.ai/aft26/CFP.html",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
       "abstract_deadline": "2026-05-20 23:59:59",
       "paper_deadline": "2026-05-27 23:59:59",
       "notification_date": null,
@@ -8027,20 +7301,6 @@
       "source": "ccf"
     }
   ],
-  "2340": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": "2025-03-04 23:59:00",
-      "paper_deadline": "2025-03-10 14:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "UC Santa Cruz, Santa Cruz, California, United States",
-      "conference_dates": "Sep 08 2025",
-      "cfp_url": "https://2025.nesyconf.org/",
-      "source": "openreview"
-    }
-  ],
   "2348": [
     {
       "cycle": null,
@@ -8052,6 +7312,18 @@
       "location": "Ottawa, Ontario, Canada",
       "conference_dates": "April 27-28, 2025",
       "cfp_url": "https://conf.researchr.org/home/chase-2025",
+      "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-01-07 16:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Manhattan, New York City, USA",
+      "conference_dates": "June 24-26, 2025",
+      "cfp_url": "https://conferences.computer.org/chase2025/",
       "source": "ccf"
     },
     {
@@ -8068,6 +7340,18 @@
     },
     {
       "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-02-16 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Pittsburgh, PA, USA",
+      "conference_dates": "August 4-6, 2026",
+      "cfp_url": "https://conferences.computer.org/chase2026/",
+      "source": "ccf"
+    },
+    {
+      "cycle": null,
       "year": 2027,
       "abstract_deadline": "2026-10-23 23:59:59",
       "paper_deadline": "2026-10-30 23:59:59",
@@ -8076,6 +7360,18 @@
       "location": "Dublin, Ireland",
       "conference_dates": "April 26-27, 2027",
       "cfp_url": "https://conf.researchr.org/home/chase-2027",
+      "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2027,
+      "abstract_deadline": null,
+      "paper_deadline": "2027-01-31 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Chapel Hill, NC, USA",
+      "conference_dates": "Early August, 2027",
+      "cfp_url": "https://conferences.computer.org/chase2027/",
       "source": "ccf"
     }
   ],
@@ -8351,18 +7647,6 @@
       "conference_dates": "October 13-15, 2026",
       "cfp_url": "https://conf.researchr.org/home/ase-2026",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "El Paso, Texas, United States",
-      "conference_dates": "October 24 - 28",
-      "cfp_url": "https://conf.researchr.org/home/ase-2027",
-      "source": "sec-deadlines"
     }
   ],
   "28": [
@@ -8491,18 +7775,6 @@
       "conference_dates": "November 23-26, 2026",
       "cfp_url": "https://bmvc2026.bmva.org/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": "2026-05-23 13:00:00",
-      "paper_deadline": "2026-05-30 13:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Lancaster, United Kingdom",
-      "conference_dates": "Nov 23 2026",
-      "cfp_url": "https://bmvc2026.bmva.org/",
-      "source": "openreview"
     }
   ],
   "30": [
@@ -9255,18 +8527,6 @@
       "conference_dates": "June 13 - 17, 2026",
       "cfp_url": "https://dis.acm.org/2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-07 00:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Czech Republic",
-      "conference_dates": "May 31 2026",
-      "cfp_url": "https://dis2026.ujep.cz/",
-      "source": "openreview"
     },
     {
       "cycle": null,
@@ -10177,18 +9437,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-01-09 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "September 14-18",
-      "cfp_url": "https://sites.google.com/di.uniroma1.it/esorics2026/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Winter",
       "year": 2026,
       "abstract_deadline": null,
@@ -10199,18 +9447,6 @@
       "conference_dates": "September 14-16, 2026",
       "cfp_url": "https://sites.google.com/di.uniroma1.it/esorics2026/home",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-21 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "September 14-18",
-      "cfp_url": "https://sites.google.com/di.uniroma1.it/esorics2026/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Spring",
@@ -10485,18 +9721,6 @@
       "conference_dates": "March 2-5, 2026",
       "cfp_url": "https://fc26.ifca.ai/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-24 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Barbados",
-      "conference_dates": "February 8\u201312",
-      "cfp_url": "https://fc27.ifca.ai/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Submission deadline",
@@ -10833,30 +10057,6 @@
       "conference_dates": "July 2-3, 2026",
       "cfp_url": "https://www.dimva.org/dimva2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Enschede, The Netherlands",
-      "conference_dates": "June 30 - July 2",
-      "cfp_url": "https://www.dimva.org/dimva2027/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Enschede, The Netherlands",
-      "conference_dates": "June 30 - July 2",
-      "cfp_url": "https://www.dimva.org/dimva2027/",
-      "source": "sec-deadlines"
     }
   ],
   "57": [
@@ -11059,18 +10259,6 @@
       "conference_dates": "November 18-20, 2026",
       "cfp_url": "https://acmsocc.org/2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-02 23:59",
-      "notification_date": null,
-      "timezone": "Etc/GMT+5",
-      "location": "Gwangju, South Korea",
-      "conference_dates": "April 5-9",
-      "cfp_url": "https://www.sigapp.org/sac/sac2027",
-      "source": "sec-deadlines"
     }
   ],
   "599": [
@@ -11147,18 +10335,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-03 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Tokyo, Japan",
-      "conference_dates": "September 13-17",
-      "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Summer",
       "year": 2027,
       "abstract_deadline": null,
@@ -11171,18 +10347,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Tokyo, Japan",
-      "conference_dates": "September 13-17",
-      "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Fall",
       "year": 2027,
       "abstract_deadline": null,
@@ -11193,18 +10357,6 @@
       "conference_dates": "September 13-17, 2027",
       "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 3",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-28 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Tokyo, Japan",
-      "conference_dates": "September 13-17",
-      "cfp_url": "https://www.ieee-security.org/TC/CSF2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Winter",
@@ -11395,32 +10547,6 @@
       "conference_dates": "June 1-5, 2026",
       "cfp_url": "https://msstconference.org/2026/index.html",
       "source": "ccf"
-    }
-  ],
-  "61": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-21 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Macau",
-      "conference_dates": "July 12-16",
-      "cfp_url": "https://asiaccs2027.cityu.edu.mo/home/index.html",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Macau",
-      "conference_dates": "July 12-16",
-      "cfp_url": "https://asiaccs2027.cityu.edu.mo/home/index.html",
-      "source": "sec-deadlines"
     }
   ],
   "610": [
@@ -11995,20 +11121,6 @@
       "source": "ccf"
     }
   ],
-  "665": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-10-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Istanbul, Turkey",
-      "conference_dates": "December 4-5",
-      "cfp_url": "https://adhocnets.eai-conferences.org/2025/",
-      "source": "sec-deadlines"
-    }
-  ],
   "669": [
     {
       "cycle": null,
@@ -12415,20 +11527,6 @@
       "conference_dates": "June 27 - July 2, 2027",
       "cfp_url": "https://2027.ieee-isit.org/",
       "source": "ccf"
-    }
-  ],
-  "702": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Ortigia-Syracuse (Sicily), Italy",
-      "conference_dates": "November 10-13",
-      "cfp_url": "https://www.nca-ieee.org/2026/index.html",
-      "source": "sec-deadlines"
     }
   ],
   "704": [
@@ -12975,18 +12073,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Montreal, Canada",
-      "conference_dates": "May 17-20",
-      "cfp_url": "https://sp2027.ieee-security.org/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "First Paper submission deadline",
       "year": 2027,
       "abstract_deadline": "2026-06-04 23:59:59",
@@ -12999,18 +12085,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Montreal, Canada",
-      "conference_dates": "May 17-20",
-      "cfp_url": "https://sp2027.ieee-security.org/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Second Paper submission deadline",
       "year": 2027,
       "abstract_deadline": "2026-11-10 23:59:59",
@@ -13021,30 +12095,6 @@
       "conference_dates": "May 17-19, 2027",
       "cfp_url": "https://sp2027.ieee-security.org/index.html",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 9-10",
-      "cfp_url": "https://www.usenix.org/conference/vehiclesec27",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 9-10",
-      "cfp_url": "https://www.usenix.org/conference/vehiclesec27",
-      "source": "sec-deadlines"
     }
   ],
   "755": [
@@ -13405,18 +12455,6 @@
     {
       "cycle": null,
       "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Berlin, Germany",
-      "conference_dates": "June 22-25",
-      "cfp_url": "https://dsn2027-berlin.github.io/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
       "abstract_deadline": "2026-11-25 23:59:59",
       "paper_deadline": "2026-12-02 23:59:59",
       "notification_date": null,
@@ -13502,18 +12540,6 @@
     }
   ],
   "790": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-08-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Guiyang, China",
-      "conference_dates": "November 14-17",
-      "cfp_url": "https://ieee-aiplus-2025.org/trustcom.html",
-      "source": "sec-deadlines"
-    },
     {
       "cycle": "Firm submission deadline",
       "year": 2025,
@@ -13629,18 +12655,6 @@
       "source": "ccf"
     },
     {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, Sweden",
-      "conference_dates": "June 14 - 16",
-      "cfp_url": "https://ifipsec.org/cfp.html",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Full papers",
       "year": 2027,
       "abstract_deadline": null,
@@ -13743,32 +12757,6 @@
       "source": "ccf"
     }
   ],
-  "816": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Cirencester, UK",
-      "conference_dates": "December 15-16",
-      "cfp_url": "https://ima.org.uk/28271/20th-ima-international-conference-on-cryptography-and-coding/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Abidjan, C\u00f4te d'Ivoire",
-      "conference_dates": "July 7-9",
-      "cfp_url": "https://africacrypt2027.ci/call-for-papers",
-      "source": "sec-deadlines"
-    }
-  ],
   "82": [
     {
       "cycle": null,
@@ -13807,32 +12795,6 @@
       "source": "ccf"
     }
   ],
-  "825": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Xi'an, China",
-      "conference_dates": "November 6-8, 2026",
-      "cfp_url": "https://ispec2026.github.io/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-07 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Xi'an, China",
-      "conference_dates": "November 6-8, 2026",
-      "cfp_url": "https://ispec2026.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
   "827": [
     {
       "cycle": null,
@@ -13845,18 +12807,6 @@
       "conference_dates": "October 20-22, 2025",
       "cfp_url": "https://isc25.skku.edu/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rennes, France",
-      "conference_dates": "October 28-30",
-      "cfp_url": "https://isc2026.github.io/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -14201,18 +13151,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-24 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Egham, Surrey, UK",
-      "conference_dates": "June 28 - July 1",
-      "cfp_url": "https://acns2027.isg.rhul.ac.uk/",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Cycle 1 Submission deadline",
       "year": 2027,
       "abstract_deadline": null,
@@ -14223,18 +13161,6 @@
       "conference_dates": "June 28 - July 1, 2027",
       "cfp_url": "https://acns2027.isg.rhul.ac.uk/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-21 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Egham, Surrey, UK",
-      "conference_dates": "June 28 - July 1",
-      "cfp_url": "https://acns2027.isg.rhul.ac.uk/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": "Cycle 2 Submission deadline",
@@ -14309,18 +13235,6 @@
       "conference_dates": "May 2-4, 2026",
       "cfp_url": "https://virtual.aistats.org/Conferences/2026",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": "2025-09-26 12:00:00",
-      "paper_deadline": "2025-10-03 12:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Tangier, Morocco",
-      "conference_dates": "May 02 2026",
-      "cfp_url": "https://virtual.aistats.org/Conferences/2026",
-      "source": "openreview"
     },
     {
       "cycle": null,
@@ -14473,20 +13387,6 @@
       "source": "ccf"
     }
   ],
-  "921": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rennes, France",
-      "conference_dates": "June 28 - July 1",
-      "cfp_url": "https://atc.sigops.org/2027/",
-      "source": "sec-deadlines"
-    }
-  ],
   "922": [
     {
       "cycle": "Main track",
@@ -14595,20 +13495,6 @@
       "conference_dates": "May 3-7, 2027",
       "cfp_url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
       "source": "ccf"
-    }
-  ],
-  "923": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-09 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, Sweden",
-      "conference_dates": "August 24\u201327",
-      "cfp_url": "https://www.ares-conference.eu/",
-      "source": "sec-deadlines"
     }
   ],
   "926": [
@@ -14751,18 +13637,6 @@
       "conference_dates": "August 17-21, 2025",
       "cfp_url": "https://crypto.iacr.org/2025/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-12 23:59",
-      "notification_date": null,
-      "timezone": "Etc/GMT+8",
-      "location": "Santa Barbara, CA, USA",
-      "conference_dates": "August 17-20",
-      "cfp_url": "https://crypto.iacr.org/2026/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -15157,20 +14031,6 @@
       "source": "ccf"
     }
   ],
-  "982": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-19 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Wollongong, Australia",
-      "conference_dates": "November 23-25",
-      "cfp_url": "https://uow-ic2.github.io/cans2026/index.html",
-      "source": "sec-deadlines"
-    }
-  ],
   "983": [
     {
       "cycle": null,
@@ -15551,6 +14411,20 @@
       "source": "openreview"
     }
   ],
+  "or-agents4science": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-09-17 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "",
+      "conference_dates": "Oct 22 2025",
+      "cfp_url": "https://agents4science.stanford.edu/",
+      "source": "openreview"
+    }
+  ],
   "or-agile": [
     {
       "cycle": null,
@@ -15812,6 +14686,18 @@
   "or-bhi": [
     {
       "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-06-24 19:01:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Georgia Tech, Atlanta, Georgia, United States",
+      "conference_dates": "Nov 26 2025",
+      "cfp_url": "https://bhi.embs.org/2025/",
+      "source": "openreview"
+    },
+    {
+      "cycle": null,
       "year": 2026,
       "abstract_deadline": null,
       "paper_deadline": "2026-07-07 03:59:00",
@@ -16049,9 +14935,33 @@
       "conference_dates": "Dec 08 2025",
       "cfp_url": "http://congresos.uagraria.edu.ec/",
       "source": "openreview"
+    },
+    {
+      "cycle": null,
+      "year": 2027,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-09-27 00:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Guayaquil, Ecuador",
+      "conference_dates": "Jan 18 2027",
+      "cfp_url": "https://congresos.uagraria.edu.ec/",
+      "source": "openreview"
     }
   ],
   "or-clear": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2024-11-05 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Lausanne",
+      "conference_dates": "May 07 2025",
+      "cfp_url": "https://www.cclear.cc/2025",
+      "source": "openreview"
+    },
     {
       "cycle": null,
       "year": 2026,
@@ -16353,6 +15263,20 @@
       "source": "openreview"
     }
   ],
+  "or-exphi": [
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-05-15 23:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "University of Cagliari, Italy",
+      "conference_dates": "Feb 01 2026",
+      "cfp_url": "https://sites.unica.it/6euroxphi",
+      "source": "openreview"
+    }
+  ],
   "or-facct": [
     {
       "cycle": null,
@@ -16364,20 +15288,6 @@
       "location": "Montreal, Canada",
       "conference_dates": "Jun 25 2026",
       "cfp_url": "https://facctconference.org/",
-      "source": "openreview"
-    }
-  ],
-  "or-farm": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-07-02 05:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "College Park, Maryland, United States",
-      "conference_dates": "Oct 10 2025",
-      "cfp_url": "https://sites.google.com/view/farm2025/home",
       "source": "openreview"
     }
   ],
@@ -16476,6 +15386,20 @@
       "location": "Atlanta, Georgia, United States",
       "conference_dates": "Mar 27 2025",
       "cfp_url": "https://sites.google.com/view/gt-frba-hf-conference-2025",
+      "source": "openreview"
+    }
+  ],
+  "or-ic2s2": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-02-27 12:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Norrk\u00f6ping, Sweden",
+      "conference_dates": "Jul 21 2025",
+      "cfp_url": "https://www.ic2s2-2025.org/",
       "source": "openreview"
     }
   ],
@@ -16995,18 +15919,6 @@
       "conference_dates": "Sep 25 2025",
       "cfp_url": "https://kdradjat.github.io/jdse-2025/",
       "source": "openreview"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-01 05:00:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "B\u00e2timent Henri Moissan, Universit\u00e9 Paris-Saclay",
-      "conference_dates": "Sep 24 2026",
-      "cfp_url": "https://jdse2026.github.io/",
-      "source": "openreview"
     }
   ],
   "or-jiafjfpda": [
@@ -17050,6 +15962,18 @@
     }
   ],
   "or-jita": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-09-21 22:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Plateau de Saclay, France",
+      "conference_dates": "Oct 16 2025",
+      "cfp_url": "https://jita2025.github.io/jita2025/",
+      "source": "openreview"
+    },
     {
       "cycle": null,
       "year": 2026,
@@ -17354,14 +16278,14 @@
   "or-midl": [
     {
       "cycle": null,
-      "year": 2025,
-      "abstract_deadline": "2025-01-18 12:59:00",
-      "paper_deadline": "2025-02-01 12:59:00",
+      "year": 2026,
+      "abstract_deadline": "2025-12-04 12:01:00",
+      "paper_deadline": "2025-12-11 12:01:00",
       "notification_date": null,
       "timezone": "UTC",
-      "location": "Salt Lake City, Utah, United States",
-      "conference_dates": "Jul 09 2025",
-      "cfp_url": "https://2025.midl.io/",
+      "location": "Taipei, Taiwan, ROC",
+      "conference_dates": "Jul 08 2026",
+      "cfp_url": "https://2026.midl.io",
       "source": "openreview"
     }
   ],
@@ -17665,6 +16589,20 @@
       "source": "openreview"
     }
   ],
+  "or-optsolar": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-06-03 23:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Berlin, Germany",
+      "conference_dates": "Oct 08 2025",
+      "cfp_url": "http://optsolar.eu",
+      "source": "openreview"
+    }
+  ],
   "or-pai": [
     {
       "cycle": null,
@@ -17775,6 +16713,18 @@
       "conference_dates": "Nov 13 2025",
       "cfp_url": "https://conference.albertarobotics.ca/",
       "source": "openreview"
+    },
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-09-12 05:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Edmonton, Alberta, Canada",
+      "conference_dates": "Nov 12 2026",
+      "cfp_url": "https://conference.albertarobotics.ca/",
+      "source": "openreview"
     }
   ],
   "or-rlc": [
@@ -17854,20 +16804,6 @@
       "location": "Moscow, Russian Federation",
       "conference_dates": "Mar 21 2026",
       "cfp_url": "https://rosmeetup.ru/science-eng",
-      "source": "openreview"
-    }
-  ],
-  "or-rp": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": "2025-12-08 23:59:00",
-      "paper_deadline": "2025-12-19 23:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Lisboa, Portugal",
-      "conference_dates": "Jan 02 2026",
-      "cfp_url": "https://nunojnunes.notion.site/Introduction-to-Research-Practices-e1c26278d50c4e099372c3759ebcece5?pvs=74",
       "source": "openreview"
     }
   ],
@@ -17990,6 +16926,20 @@
       "location": "Exeter, UK",
       "conference_dates": "Sep 16 2025",
       "cfp_url": "https://sites.google.com/exeter.ac.uk/superintelligenceconference/home",
+      "source": "openreview"
+    }
+  ],
+  "or-sicogg": [
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": "2026-05-16 23:59:00",
+      "paper_deadline": "2026-08-01 23:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Daejon, South Korea",
+      "conference_dates": "Aug 10 2026",
+      "cfp_url": "https://sites.google.com/view/sicogg28",
       "source": "openreview"
     }
   ],
@@ -18211,6 +17161,20 @@
       "source": "openreview"
     }
   ],
+  "or-syntaxfest": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-04-23 11:59:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Ljubljana, Slovenia",
+      "conference_dates": "Aug 26 2025",
+      "cfp_url": "https://syntaxfest.github.io/syntaxfest25/",
+      "source": "openreview"
+    }
+  ],
   "or-taai": [
     {
       "cycle": null,
@@ -18417,20 +17381,6 @@
       "source": "openreview"
     }
   ],
-  "or-wcmnm": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-10 23:59:00",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Arizona State University",
-      "conference_dates": "Mar 08 2027",
-      "cfp_url": "https://na.eventscloud.com/website/93824/",
-      "source": "openreview"
-    }
-  ],
   "or-wikidataandresearch": [
     {
       "cycle": null,
@@ -18442,6 +17392,20 @@
       "location": "Firenze, Italy",
       "conference_dates": "Jun 05 2025",
       "cfp_url": "https://meta.wikimedia.org/wiki/Wikidata_and_research",
+      "source": "openreview"
+    }
+  ],
+  "or-xphi": [
+    {
+      "cycle": null,
+      "year": 2025,
+      "abstract_deadline": null,
+      "paper_deadline": "2025-03-03 12:00:00",
+      "notification_date": null,
+      "timezone": "UTC",
+      "location": "Norwich, UK",
+      "conference_dates": "Jul 10 2025",
+      "cfp_url": "https://x-phi.uea.ac.uk/EuroX-Phi2025-conference/",
       "source": "openreview"
     }
   ],
@@ -18473,20 +17437,6 @@
       "source": "openreview"
     }
   ],
-  "pc-acmsatcps": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Frankfurt, Germany",
-      "conference_dates": "June 25",
-      "cfp_url": "https://sites.google.com/view/sat-cps2026/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-acmturc": [
     {
       "cycle": null,
@@ -18499,142 +17449,6 @@
       "conference_dates": "July 11-12, 2026",
       "cfp_url": "https://www.acmturc.com/2026/en/",
       "source": "ccf"
-    }
-  ],
-  "pc-acnsisc": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook University, NY, USA",
-      "conference_dates": "June 2026",
-      "cfp_url": "https://acns-isc.github.io/2026/index.html",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-adiot": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-21 23:59",
-      "notification_date": null,
-      "timezone": "Asia/Shanghai",
-      "location": "Hangzhou, China",
-      "conference_dates": "December 18-20",
-      "cfp_url": "https://adiot.sptagelab.org/2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-aiccps": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/aiccps",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-aihws": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-14 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook, New York, USA",
-      "conference_dates": "June 25",
-      "cfp_url": "http://aihws2026.aisylab.com/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-24 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "The Hague, The Netherlands",
-      "conference_dates": "November 15-19, 2026",
-      "cfp_url": "https://aisec.cc",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-aiots": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-01-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook, NY, USA",
-      "conference_dates": "June 22",
-      "cfp_url": "https://aiots26.github.io/main/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-13 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook, NY, USA",
-      "conference_dates": "June 22",
-      "cfp_url": "https://aiots26.github.io/main/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-anubis": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-07 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "September 18",
-      "cfp_url": "https://superviz.inria.fr/anubis26/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-apf": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Salzburg, Austria",
-      "conference_dates": "September 9-10",
-      "cfp_url": "https://privacyforum.eu/callforpapers.html",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-apkc": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-01-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Bangalore, India",
-      "conference_dates": "June 2",
-      "cfp_url": "https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html",
-      "source": "sec-deadlines"
     }
   ],
   "pc-apnet": [
@@ -18741,74 +17555,6 @@
       "source": "ccf"
     }
   ],
-  "pc-asianhost": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-14 23:59",
-      "notification_date": null,
-      "timezone": "Asia/Shanghai",
-      "location": "Kharagpur, India",
-      "conference_dates": "December 11-13",
-      "cfp_url": "https://www.asianhost.org/2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-b4ti": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Barcelona, Spain",
-      "conference_dates": "November 16-20",
-      "cfp_url": "https://bcca-conference.org/2026/Workshops/B4TI.php",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cascade": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-03 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Heilbronn, Germany",
-      "conference_dates": "April 4-7",
-      "cfp_url": "https://cascade-conference.org/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Heilbronn, Germany",
-      "conference_dates": "April 4-7",
-      "cfp_url": "https://cascade-conference.org/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cbt": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "September 26",
-      "cfp_url": "http://cbtworkshop.org/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-cccg": [
     {
       "cycle": null,
@@ -18833,110 +17579,6 @@
       "conference_dates": "August 12-14, 2026",
       "cfp_url": "https://sites.google.com/view/cccg-2026/home",
       "source": "ccf"
-    }
-  ],
-  "pc-ccsw": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-06-24 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Taipei, Taiwan, China",
-      "conference_dates": "October 17",
-      "cfp_url": "https://ccsw.io/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-checkmate": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-07-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Taipei, Taiwan",
-      "conference_dates": "October 17",
-      "cfp_url": "https://checkmate-workshop.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cic": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": null,
-      "conference_dates": null,
-      "cfp_url": "https://cic.iacr.org/page/callforpapers",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-04 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": null,
-      "conference_dates": null,
-      "cfp_url": "https://cic.iacr.org/page/callforpapers",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 3",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": null,
-      "conference_dates": null,
-      "cfp_url": "https://cic.iacr.org/page/callforpapers",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 4",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-26 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": null,
-      "conference_dates": null,
-      "cfp_url": "https://cic.iacr.org/page/callforpapers",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cimss": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Royal Holloway, Egham, UK",
-      "conference_dates": "June 28 - July 1",
-      "cfp_url": "https://cimss2027.github.io/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-05 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Royal Holloway, Egham, UK",
-      "conference_dates": "June 28 - July 1",
-      "cfp_url": "https://cimss2027.github.io/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-clef": [
@@ -18965,20 +17607,6 @@
       "source": "ccf"
     }
   ],
-  "pc-cloudresiot": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-03-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Tokyo, Japan",
-      "conference_dates": "August 4-7",
-      "cfp_url": "https://www.cloudresiot.com/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-cns": [
     {
       "cycle": null,
@@ -18991,18 +17619,6 @@
       "conference_dates": "September 8-10, 2025",
       "cfp_url": "https://cns2025.ieee-cns.org/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Newark, DE, USA",
-      "conference_dates": "September 14 - 17",
-      "cfp_url": "https://cns2026.ieee-cns.org/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -19041,18 +17657,6 @@
       "conference_dates": "June 23-25, 2026",
       "cfp_url": "https://www.codaspy.org/2026/",
       "source": "ccf"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-23 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Fort Collins, CO, USA",
-      "conference_dates": "June 14-17",
-      "cfp_url": "http://www.codaspy.org/2027/",
-      "source": "sec-deadlines"
     },
     {
       "cycle": null,
@@ -19146,18 +17750,6 @@
       "cycle": null,
       "year": 2027,
       "abstract_deadline": null,
-      "paper_deadline": "2026-12-05 23:59:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Tokyo, Japan",
-      "conference_dates": "March 23-26, 2027",
-      "cfp_url": "https://cpal.cc/",
-      "source": "conference-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
       "paper_deadline": "2026-12-12 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
@@ -19165,104 +17757,6 @@
       "conference_dates": "March 23-26, 2027",
       "cfp_url": "https://cpal.cc/",
       "source": "ccf"
-    }
-  ],
-  "pc-cpra": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/cpra",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cpsiotsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "The Hague, The Netherlands",
-      "conference_dates": "November 15-19",
-      "cfp_url": "https://sites.google.com/view/cpsiotsec2026",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cpss": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Macau",
-      "conference_dates": "July 13",
-      "cfp_url": "https://cpss-workshop.github.io/2027/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cpssec": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-07-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Avignon, France",
-      "conference_dates": "September 11",
-      "cfp_url": "https://spritz.math.unipd.it/events/2025/CPS-Sec2025/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cscs": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-06-29 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Taipei, Taiwan",
-      "conference_dates": "October 17",
-      "cfp_url": "https://acm-cscs.org",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cset": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-09-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Honolulu, Hawaii, USA",
-      "conference_dates": "December 8",
-      "cfp_url": "https://cset25.isi.edu/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-cuing": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/cuing",
-      "source": "sec-deadlines"
     }
   ],
   "pc-cvc": [
@@ -19325,76 +17819,6 @@
       "conference_dates": "April 15-16, 2027",
       "cfp_url": "https://saiconference.com/CVC",
       "source": "ccf"
-    }
-  ],
-  "pc-cyrestrust": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/cyrestrust",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-data4softsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-20 23:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "San Francisco, California, USA",
-      "conference_dates": "May 21, 2026",
-      "cfp_url": "https://data4softsec26.ieee-security.org",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-dcsci": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-04 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Buford, Georgia, USA",
-      "conference_dates": "Sep 2-3, 2026",
-      "cfp_url": "https://dcs-ci.github.io",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-devsecopsro": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-03-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Venice, Italy",
-      "conference_dates": "July 4",
-      "cfp_url": "https://spritz.math.unipd.it/events/2025/devSecOpsRO/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-dfceurope": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-09 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Edinburgh, Scotland",
-      "conference_dates": "March 30-April 2",
-      "cfp_url": "https://dfrws.org/conferences/dfceurope2027/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-dfrws": [
@@ -19461,60 +17885,30 @@
       "source": "ccf"
     }
   ],
-  "pc-dpm": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-01 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Rome, Italy",
-      "conference_dates": "September 26",
-      "cfp_url": "https://deic.uab.cat/dpm/dpm2026/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-dsc": [
     {
       "cycle": null,
-      "year": 2026,
+      "year": 2025,
       "abstract_deadline": null,
-      "paper_deadline": "2026-07-15 23:59",
+      "paper_deadline": "2025-06-20 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
-      "location": "NYC, USA",
-      "conference_dates": "October 9-11",
-      "cfp_url": "https://attend.ieee.org/dsc/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-ecrime": [
+      "location": "Xiong\u2019an, China",
+      "conference_dates": "August 15-17, 2025",
+      "cfp_url": "https://dsc.pcl.ac.cn/2025/",
+      "source": "ccf"
+    },
     {
       "cycle": null,
       "year": 2026,
       "abstract_deadline": null,
-      "paper_deadline": "2026-05-30 23:59",
+      "paper_deadline": "2026-09-05 23:59:59",
       "notification_date": null,
       "timezone": "AoE",
-      "location": "Lisbon, Portugal",
-      "conference_dates": "November 2-6",
-      "cfp_url": "https://apwg.org/events/ecrime2026",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-edid": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/edid",
-      "source": "sec-deadlines"
+      "location": "Qingdao, China",
+      "conference_dates": "November 6-8, 2026",
+      "cfp_url": "https://dsc.pcl.ac.cn/2026/",
+      "source": "ccf"
     }
   ],
   "pc-egsr": [
@@ -19541,20 +17935,6 @@
       "conference_dates": "July 1-3, 2026",
       "cfp_url": "https://egsr2026.inria.fr/",
       "source": "ccf"
-    }
-  ],
-  "pc-energysp": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-05 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Banff, Canada",
-      "conference_dates": "June 22",
-      "cfp_url": "https://energysp.github.io/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-etaps": [
@@ -19669,48 +18049,6 @@
       "source": "ccf"
     }
   ],
-  "pc-eurosec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-03 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Edinburgh, UK",
-      "conference_dates": "April 27",
-      "cfp_url": "https://eurosec-workshop.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-eurousec": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-05-09 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Manchester, UK",
-      "conference_dates": "September 10-September 11",
-      "cfp_url": "https://eurousec2025.cis.strath.ac.uk/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-fl": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-13 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Bangalore, India",
-      "conference_dates": "June 2",
-      "cfp_url": "https://federated-learning.org/fl-asiaccs-2026/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-fpt": [
     {
       "cycle": "Journal track",
@@ -19761,20 +18099,6 @@
       "source": "ccf"
     }
   ],
-  "pc-fuzzing": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-12-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Diego, CA, USA",
-      "conference_dates": "February 27",
-      "cfp_url": "https://fuzzing-workshop.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-glsvlsi": [
     {
       "cycle": null,
@@ -19801,34 +18125,6 @@
       "source": "ccf"
     }
   ],
-  "pc-grasec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-11 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/grasec",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-hasp": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-07-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Seoul, Korea",
-      "conference_dates": "October 18",
-      "cfp_url": "https://haspworkshop.org/2025/index.html",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-hipeac": [
     {
       "cycle": null,
@@ -19841,32 +18137,6 @@
       "conference_dates": "January 18-20, 2027",
       "cfp_url": "https://www.hipeac.net/2027/glasgow/#/call-for-papers/",
       "source": "ccf"
-    }
-  ],
-  "pc-host": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-23 11:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Washington DC, USA",
-      "conference_dates": "May 3-6",
-      "cfp_url": "https://host.conferences.computer.org/2027/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-11-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Washington DC, USA",
-      "conference_dates": "May 3-6",
-      "cfp_url": "https://host.conferences.computer.org/2027/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-hotstorage": [
@@ -19971,62 +18241,6 @@
       "source": "ccf"
     }
   ],
-  "pc-icetcs": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Genoa, Italy",
-      "conference_dates": "October 12-13",
-      "cfp_url": "https://ritechs.org/conferences/ICETCS2026",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-icsc": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Abu Dhabi, UAE",
-      "conference_dates": "September 15-18",
-      "cfp_url": "https://icsc-conference.org/2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-icss": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-28 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Los Angeles, California, USA",
-      "conference_dates": "December 8",
-      "cfp_url": "https://www.acsac.org/2026/workshops/icss/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-ifipsc": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Leuven, Belgium",
-      "conference_dates": "August 10-14",
-      "cfp_url": "https://ifip-summerschool.org/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-ifipwg119": [
     {
       "cycle": null,
@@ -20065,20 +18279,6 @@
       "source": "ccf"
     }
   ],
-  "pc-ifipwndss": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-22 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, Sweden",
-      "conference_dates": "June 15-16",
-      "cfp_url": "https://ifiptc11.org/wg114-events/wg114-workshop",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-iiswc": [
     {
       "cycle": null,
@@ -20103,20 +18303,6 @@
       "conference_dates": "September 28-29, 2026",
       "cfp_url": "https://iiswc.org/iiswc2026/",
       "source": "ccf"
-    }
-  ],
-  "pc-imf": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-04-20 23:59",
-      "notification_date": null,
-      "timezone": "Etc/UTC",
-      "location": "Bonn, Germany",
-      "conference_dates": "September 15\u201316",
-      "cfp_url": "https://www.imf-conference.org/cfp.html",
-      "source": "sec-deadlines"
     }
   ],
   "pc-internetware": [
@@ -20169,20 +18355,6 @@
       "source": "ccf"
     }
   ],
-  "pc-isdfs": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, CA, USA",
-      "conference_dates": "March 25-26",
-      "cfp_url": "https://www.isdfs.org/2027/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-ispd": [
     {
       "cycle": null,
@@ -20221,48 +18393,6 @@
       "source": "ccf"
     }
   ],
-  "pc-itasec": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Siena, Tuscany, Italy",
-      "conference_dates": "February 8-12",
-      "cfp_url": "https://itasec.it/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-latincrypt": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-05-16 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Medellin, Colombia",
-      "conference_dates": "October 1-3",
-      "cfp_url": "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-lightsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Antalya, Turkiye",
-      "conference_dates": "October 11",
-      "cfp_url": "https://lightsec2026.com/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-log": [
     {
       "cycle": "Abstract cutoff unresolved; full precision unverified",
@@ -20299,34 +18429,6 @@
       "conference_dates": "November 20-22, 2026",
       "cfp_url": "https://logconference.org/",
       "source": "ccf"
-    }
-  ],
-  "pc-maliot": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-13 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Catania, Italy",
-      "conference_dates": "May 19",
-      "cfp_url": "https://security.ucc.ie/mal-iot2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-marcas": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-05-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Daytona Beach, FL, USA",
-      "conference_dates": "October 18-21",
-      "cfp_url": "https://www.lcn-marcas.org",
-      "source": "sec-deadlines"
     }
   ],
   "pc-mlsys": [
@@ -20405,20 +18507,6 @@
       "source": "ccf"
     }
   ],
-  "pc-nextgsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook, New York, USA",
-      "conference_dates": "June 23-26",
-      "cfp_url": "https://nextg-sec.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-nlpcc": [
     {
       "cycle": null,
@@ -20469,62 +18557,6 @@
       "source": "ccf"
     }
   ],
-  "pc-nordsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Aarhus, Denmark",
-      "conference_dates": "November 11-12",
-      "cfp_url": "http://nordsec2026.dk/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-nsssocialsec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Hangzhou, China",
-      "conference_dates": "October 30 - November 1",
-      "cfp_url": "https://nsclab.org/nss2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-pqqs": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, USA",
-      "conference_dates": "November 02-04",
-      "cfp_url": "https://www.pqqs.org",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-pqreadysec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/pq-readysec",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-prcv": [
     {
       "cycle": null,
@@ -20551,20 +18583,6 @@
       "source": "ccf"
     }
   ],
-  "pc-privaci": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-05 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Quebec City, Canada",
-      "conference_dates": "June 10-11",
-      "cfp_url": "https://privaci.info/symposium/2027/cfp.html",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-probml": [
     {
       "cycle": null,
@@ -20589,74 +18607,6 @@
       "conference_dates": "July 5, 2026",
       "cfp_url": "https://probml.cc",
       "source": "ccf"
-    }
-  ],
-  "pc-rdgpt": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/rdgpt",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-risc": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, CA, USA",
-      "conference_dates": "November 4-6",
-      "cfp_url": "https://risc.ieee-cs.org/2026/call-for-papers/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-22 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, CA, USA",
-      "conference_dates": "November 4-6",
-      "cfp_url": "https://risc.ieee-cs.org/2026/call-for-papers/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-safeml": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-04 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Sebastian, Spain",
-      "conference_dates": "May 17 - 21",
-      "cfp_url": "https://conf.researchr.org/home/icst-2027/safe-ml-2027",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-safethings": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-02-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Francisco, CA, USA",
-      "conference_dates": "May 15",
-      "cfp_url": "https://safethings25.ieee-security.org/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-sai": [
@@ -20723,18 +18673,6 @@
   ],
   "pc-sais": [
     {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-02-04 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Santa Clara, CA, USA",
-      "conference_dates": "June 7\u20138",
-      "cfp_url": "https://www.usenix.org/conference/sais27",
-      "source": "sec-deadlines"
-    },
-    {
       "cycle": "Paper submission deadline",
       "year": 2027,
       "abstract_deadline": null,
@@ -20775,18 +18713,6 @@
     {
       "cycle": null,
       "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-29 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Reykjavik, Iceland",
-      "conference_dates": "May 3\u20136",
-      "cfp_url": "https://satml.org/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": null,
-      "year": 2027,
       "abstract_deadline": "2026-09-22 23:59:59",
       "paper_deadline": "2026-09-29 23:59:59",
       "notification_date": null,
@@ -20795,116 +18721,6 @@
       "conference_dates": "May 4-6, 2027",
       "cfp_url": "https://satml.org/",
       "source": "ccf"
-    }
-  ],
-  "pc-sci": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-03-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Munich, Germany",
-      "conference_dates": "June 24",
-      "cfp_url": "https://acns-sci.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-scisec": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-31 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Beijing, China",
-      "conference_dates": "May 29-31",
-      "cfp_url": "https://scisec.org/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-scp": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-25 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Belval, Luxembourg",
-      "conference_dates": "September 2-3",
-      "cfp_url": "https://scpconf.eu/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-secdev": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-05 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Montreal, Canada",
-      "conference_dates": "July 5-6",
-      "cfp_url": "https://conf.researchr.org/home/secdev-2026",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-securityforspacesystems": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-04-16 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "ESTEC, Noordwijk, Netherlands",
-      "conference_dates": "November 4 - 6",
-      "cfp_url": "https://security4space.esa.int/2025/cfp/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-06-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "ESTEC, Noordwijk, Netherlands",
-      "conference_dates": "November 4 - 6",
-      "cfp_url": "https://security4space.esa.int/2025/cfp/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-sensorssp": [
-    {
-      "cycle": null,
-      "year": 2025,
-      "abstract_deadline": null,
-      "paper_deadline": "2025-02-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Irvine, USA",
-      "conference_dates": "May 6",
-      "cfp_url": "https://emtechlab.github.io/sensors-security-privacy-workshop/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-serim": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-10 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Lisbon, Portugal",
-      "conference_dates": "July 10",
-      "cfp_url": "https://st.fbk.eu/events/SeRIM2026/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-sigirap": [
@@ -20933,20 +18749,6 @@
       "source": "ccf"
     }
   ],
-  "pc-simla": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-03-20 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Stony Brook University, NY, USA",
-      "conference_dates": "June 22-25",
-      "cfp_url": "https://simlaacns.github.io/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-slt": [
     {
       "cycle": "Abstract registration / full paper",
@@ -20959,32 +18761,6 @@
       "conference_dates": "December 13-16, 2026",
       "cfp_url": "https://attend.ieee.org/slt-2026/",
       "source": "ccf"
-    }
-  ],
-  "pc-smartsp": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-08 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Detroit, MI, USA",
-      "conference_dates": "November 5\u20136",
-      "cfp_url": "https://smartsp.eai-conferences.org/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-30 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Detroit, MI, USA",
-      "conference_dates": "November 5\u20136",
-      "cfp_url": "https://smartsp.eai-conferences.org/",
-      "source": "sec-deadlines"
     }
   ],
   "pc-smi": [
@@ -21023,128 +18799,6 @@
       "conference_dates": "June 21-25, 2027",
       "cfp_url": "https://smiconf.github.io/2027/",
       "source": "ccf"
-    }
-  ],
-  "pc-spaiml": [
-    {
-      "cycle": null,
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-13 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Washington, D.C., USA",
-      "conference_dates": "March 7-9",
-      "cfp_url": "https://spaiml.com/2027",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-spetvid": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-05-18 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/spetvid",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-ssr": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-09-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Baltimore, MD, USA",
-      "conference_dates": "December 13-15",
-      "cfp_url": "https://ssresearch26.umbc.edu/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-takedown": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-13 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "The Hague, The Netherlands",
-      "conference_dates": "December 7-11",
-      "cfp_url": "https://takedown-workshop.com/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-tdi": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-02-22 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Verona, Italy",
-      "conference_dates": "April 20-21",
-      "cfp_url": "https://st.fbk.eu/events/TDI2026/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-tpsisa": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-06-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, CA, USA",
-      "conference_dates": "November 4-6",
-      "cfp_url": "https://tps.ieee-cs.org/2026/call-for-papers/",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-08-22 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "San Jose, CA, USA",
-      "conference_dates": "November 4-6",
-      "cfp_url": "https://tps.ieee-cs.org/2026/call-for-papers/",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-uasc": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-28 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Amsterdam, Netherlands",
-      "conference_dates": "February 3-4",
-      "cfp_url": "https://uasc.cc",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-10-27 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Amsterdam, Netherlands",
-      "conference_dates": "February 3-4",
-      "cfp_url": "https://uasc.cc",
-      "source": "sec-deadlines"
     }
   ],
   "pc-whc": [
@@ -21199,20 +18853,6 @@
       "source": "ccf"
     }
   ],
-  "pc-wifs": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-07-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Sendai, Japan",
-      "conference_dates": "December 7-11",
-      "cfp_url": "https://wifs2026.utt.fr/",
-      "source": "sec-deadlines"
-    }
-  ],
   "pc-wine": [
     {
       "cycle": null,
@@ -21237,46 +18877,6 @@
       "conference_dates": "December 1-4, 2026",
       "cfp_url": "https://wine2026conf.github.io/",
       "source": "ccf"
-    }
-  ],
-  "pc-woot": [
-    {
-      "cycle": "Cycle 1",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-12-17 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 9\u201310",
-      "cfp_url": "https://www.usenix.org/conference/woot27/call-for-papers",
-      "source": "sec-deadlines"
-    },
-    {
-      "cycle": "Cycle 2",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-03-02 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Denver, CO, USA",
-      "conference_dates": "August 9\u201310",
-      "cfp_url": "https://www.usenix.org/conference/woot27/call-for-papers",
-      "source": "sec-deadlines"
-    }
-  ],
-  "pc-wsdf": [
-    {
-      "cycle": null,
-      "year": 2026,
-      "abstract_deadline": null,
-      "paper_deadline": "2026-04-15 23:59",
-      "notification_date": null,
-      "timezone": "AoE",
-      "location": "Link\u00f6ping, SE",
-      "conference_dates": "August 24-27",
-      "cfp_url": "https://www.ares-conference.eu/wsdf",
-      "source": "sec-deadlines"
     }
   ]
 }
