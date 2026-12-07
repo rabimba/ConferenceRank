@@ -318,6 +318,23 @@
    "location": "Milan, Italy"
   }
  ],
+ "automl": [
+  {
+   "year": 2023,
+   "tiers": {
+    "Poster": 24,
+    "Reject": 1
+   },
+   "accepted": 24
+  },
+  {
+   "year": 2024,
+   "tiers": {
+    "Poster": 7
+   },
+   "accepted": 7
+  }
+ ],
  "colm": [
   {
    "year": 2024,
@@ -338,6 +355,13 @@
    "total": 418,
    "rate": 100.0,
    "location": "Montreal, Canada"
+  },
+  {
+   "year": 2026,
+   "tiers": {
+    "Accept": 856
+   },
+   "accepted": 856
   }
  ],
  "corl": [
@@ -432,8 +456,8 @@
    "year": 2016,
    "tiers": {
     "Poster": 437,
-    "Oral": 83,
-    "Spotlight": 123
+    "Spotlight": 123,
+    "Oral": 83
    },
    "accepted": 643,
    "total": 2145,
@@ -444,8 +468,8 @@
    "year": 2017,
    "tiers": {
     "Poster": 568,
-    "Oral": 71,
-    "Spotlight": 144
+    "Spotlight": 144,
+    "Oral": 71
    },
    "accepted": 783,
    "total": 2680,
@@ -456,8 +480,8 @@
    "year": 2018,
    "tiers": {
     "Poster": 685,
-    "Oral": 70,
-    "Spotlight": 224
+    "Spotlight": 224,
+    "Oral": 70
    },
    "accepted": 979,
    "total": 3359,
@@ -509,8 +533,8 @@
    "year": 2023,
    "tiers": {
     "Poster": 2136,
-    "Highlight": 235,
-    "Award candidates": 12
+    "Spotlight": 235,
+    "Award candidate": 12
    },
    "accepted": 2360,
    "total": 9155,
@@ -521,7 +545,7 @@
    "year": 2024,
    "tiers": {
     "Poster": 2305,
-    "Highlight": 324,
+    "Spotlight": 324,
     "Oral": 90
    },
    "accepted": 2719,
@@ -533,7 +557,7 @@
    "year": 2025,
    "tiers": {
     "Poster": 2468,
-    "Highlight": 388,
+    "Spotlight": 388,
     "Award candidate": 15
    },
    "accepted": 2878,
@@ -773,8 +797,8 @@
    "tiers": {
     "Poster": 531,
     "Spotlight": 108,
-    "Reject": 1526,
-    "Talk": 48
+    "Oral": 48,
+    "Reject": 1526
    },
    "accepted": 687,
    "total": 2594,
@@ -846,18 +870,18 @@
   {
    "year": 2026,
    "tiers": {
-    "Poster": 5126,
+    "Poster": 5127,
     "Oral": 224,
-    "Reject": 8343
+    "Reject": 8345
    },
-   "accepted": 5350,
+   "accepted": 5351,
    "total": 19814,
-   "rate": 27.0
+   "rate": 27.01
   },
   {
    "year": 2027,
    "tiers": {},
-   "total": 42789
+   "total": 42762
   }
  ],
  "icml": [
@@ -973,24 +997,25 @@
   {
    "year": 2025,
    "tiers": {
-    "Poster": 2947,
-    "Spotlight": 313,
-    "Oral": 108,
-    "Reject": 162
+    "Poster": 2968,
+    "Spotlight": 213,
+    "Oral": 109,
+    "Reject": 167
    },
-   "accepted": 3260,
+   "accepted": 3290,
    "total": 12107,
-   "rate": 26.93,
+   "rate": 27.17,
    "location": "Vancouver, Canada"
   },
   {
    "year": 2026,
    "tiers": {
-    "Poster": 1
+    "Poster": 5805,
+    "Spotlight": 536
    },
-   "accepted": 1,
-   "total": 418,
-   "rate": 0.24
+   "accepted": 6341,
+   "total": 6341,
+   "rate": 100.0
   }
  ],
  "icra": [
@@ -1729,25 +1754,25 @@
   {
    "year": 2025,
    "tiers": {
-    "Poster": 4515,
-    "Spotlight": 683,
-    "Oral": 77,
-    "Reject": 251
+    "Poster": 4529,
+    "Spotlight": 686,
+    "Oral": 78,
+    "Reject": 258
    },
-   "accepted": 5275,
-   "total": 5526,
-   "rate": 95.46,
+   "accepted": 5293,
+   "total": 5899,
+   "rate": 89.73,
    "location": "San Diego, USA"
   },
   {
    "year": 2026,
    "tiers": {
-    "Poster": 7492,
+    "Poster": 7494,
     "Spotlight": 291,
     "Oral": 113,
     "Reject": 294
    },
-   "accepted": 7896
+   "accepted": 7898
   }
  ],
  "rss": [
