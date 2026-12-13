@@ -1249,6 +1249,14 @@
       "submitted": 192
     }
   ],
+  "cns": [
+    {
+      "year": 2024,
+      "rate": 29.41,
+      "accepted": 35,
+      "submitted": 119
+    }
+  ],
   "cocoon": [
     {
       "year": 2021,
@@ -7613,6 +7621,14 @@
       "rate": 28.93,
       "accepted": 70,
       "submitted": 242
+    }
+  ],
+  "trustcom": [
+    {
+      "year": 2024,
+      "rate": 19.64,
+      "accepted": 109,
+      "submitted": 555
     }
   ],
   "uai": [
