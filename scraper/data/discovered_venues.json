@@ -3221,6 +3221,24 @@
     "emerging": true
   },
   {
+    "id": "or-lingcologne",
+    "title": "LingCologne 2027 \u2013 Coordination in Interaction",
+    "acronym": "LingCologne",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://lingcologne.uni-koeln.de/",
+    "evidence": [
+      "openreview-verified:LingCologne/2027/Conference",
+      "openreview-year:LingCologne/2027/Conference",
+      "openreview:LingCologne/2027/Conference"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-linguisticsprague",
     "title": "Linguistics Prague 2026",
     "acronym": "Linguistics_Prague",
@@ -5037,6 +5055,24 @@
       "openreview-verified:uk-ai.org/UKAI/2026/Conference",
       "openreview-year:uk-ai.org/UKAI/2026/Conference",
       "openreview:uk-ai.org/UKAI/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "or-uklvc",
+    "title": "UK Language Variation and Change 16",
+    "acronym": "UKLVC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://www.birmingham.ac.uk/events/uk-language-variation-and-change-2027-conference",
+    "evidence": [
+      "openreview-verified:UKLVC/2027/Conference",
+      "openreview-year:UKLVC/2027/Conference",
+      "openreview:UKLVC/2027/Conference"
     ],
     "emerging": true
   },
