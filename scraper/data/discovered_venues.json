@@ -1989,6 +1989,24 @@
     "emerging": true
   },
   {
+    "id": "or-healtac",
+    "title": "10th Healthcare Text Analytics Conference",
+    "acronym": "HealTAC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://healtac2027.github.io/",
+    "evidence": [
+      "openreview-verified:HealTAC/2027/Conference",
+      "openreview-year:HealTAC/2027/Conference",
+      "openreview:HealTAC/2027/Conference"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-hf",
     "title": "2025 Georgia Tech - Atlanta Fed Household Finance Conference",
     "acronym": "HF",
@@ -2767,6 +2785,24 @@
       "openreview-verified:IN-CYPHER/2026/Conference",
       "openreview-year:IN-CYPHER/2026/Conference",
       "openreview:IN-CYPHER/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "or-indigai",
+    "title": "From Universal to Indigenous: Indigenising AI",
+    "acronym": "IndigAI",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://www.iimj.ac.in/indigai-2027/index.php",
+    "evidence": [
+      "openreview-verified:IndigAI/2027/Conference",
+      "openreview-year:IndigAI/2027/Conference",
+      "openreview:IndigAI/2027/Conference"
     ],
     "emerging": true
   },
@@ -4945,6 +4981,24 @@
       "openreview-verified:utexas.edu/TLS/2026/Conference",
       "openreview-year:utexas.edu/TLS/2026/Conference",
       "openreview:utexas.edu/TLS/2026/Conference"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "or-transai",
+    "title": "2027 International Conference on Transdisciplinary Artificial Intelligence 2027",
+    "acronym": "TransAI",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://www.TransAI.org",
+    "evidence": [
+      "openreview-verified:IEEE.org/TransAI/2027/Conference",
+      "openreview-year:IEEE.org/TransAI/2027/Conference",
+      "openreview:IEEE.org/TransAI/2027/Conference"
     ],
     "emerging": true
   },
