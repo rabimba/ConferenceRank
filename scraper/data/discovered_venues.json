@@ -5764,9 +5764,9 @@
     "rank": "Unranked",
     "for_codes": [],
     "categories": [
-      "General & Interdisciplinary CS"
+      "Data Management & Mining"
     ],
-    "dblp_url": "clef",
+    "dblp_url": "https://dblp.org/db/conf/clef/index.html",
     "website": "https://clef2025.clef-initiative.eu/",
     "evidence": [
       "ccf:CLEF",
