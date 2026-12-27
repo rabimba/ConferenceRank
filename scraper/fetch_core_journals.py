@@ -81,9 +81,15 @@ def fetch_and_parse():
     if os.path.exists(CA_BUNDLE):
         session.verify = CA_BUNDLE
 
+    max_age = int(os.environ.get("CORE_JOURNALS_MAX_AGE_DAYS", "30"))
     for src in SOURCES:
         cache_file = RAW / f"export_{src}.csv"
-        if cache_file.exists():
+        cache_fresh = (
+            cache_file.exists()
+            and not os.environ.get("FORCE_FETCH")
+            and (time.time() - cache_file.stat().st_mtime) < max_age * 86400
+        )
+        if cache_fresh:
             text = cache_file.read_text(encoding="utf-8")
         else:
             url = f"{BASE}?search=&by=all&source={src}&do=Export"

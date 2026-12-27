@@ -14,5 +14,13 @@
   {
     "acronym": "UbiComp/ISWC",
     "reason": "duplicate of CORE venue 1825 (dblp:huc)"
+  },
+  {
+    "acronym": "CEC",
+    "reason": "non-CS OpenReview collision (Christian Engineering Conference) colliding with CORE 2061 (IEEE CEC)"
+  },
+  {
+    "acronym": "GRAB-IT.it",
+    "reason": "non-CS workshop (Organic Food & Farming Systems)"
   }
 ]

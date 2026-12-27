@@ -88,15 +88,21 @@ def cached_get(url: str, name: str, max_age_days: int | None = None) -> str:
 
 def fetch_csv(source: str) -> list[dict]:
     url = f"{BASE}?search=&by=all&source={source}&do=Export"
-    text = cached_get(url, f"export_{source}.csv")
+    text = cached_get(url, f"export_{source}.csv", max_age_days=30)
     rows = []
     for rec in csv.reader(io.StringIO(text)):
         if not rec or len(rec) < 6:
             continue
+        title = rec[1].strip()
+        if "Ã" in title or "â€" in title:
+            try:
+                title = title.encode("latin-1").decode("utf-8")
+            except (UnicodeEncodeError, UnicodeDecodeError):
+                pass
         # id, title, acronym, source, rank, dblp, for1, for2, for3...
         rows.append({
             "id": rec[0].strip(),
-            "title": rec[1].strip(),
+            "title": title,
             "acronym": rec[2].strip(),
             "rank": rec[4].strip(),
             "has_dblp": rec[5].strip().lower() == "yes",
@@ -160,7 +166,7 @@ def main():
     done = 0
     for vid, row in all_rows.items():
         try:
-            html = cached_get(f"{BASE}{vid}/", f"detail_{vid}.html")
+            html = cached_get(f"{BASE}{vid}/", f"detail_{vid}.html", max_age_days=30)
         except Exception as e:
             print(f"  ! {vid}: {e}")
             continue

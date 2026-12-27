@@ -1,5 +1,239 @@
 [
   {
+    "id": "dblp-ats",
+    "title": "IEEE Asian Test Symposium",
+    "acronym": "ATS",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/ats",
+    "website": "https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/",
+    "evidence": [
+      "ccf:ATS",
+      "conference-deadlines:ATS",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-bibm",
+    "title": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "acronym": "BIBM",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/bibm",
+    "website": "https://ieeebibm.org/BIBM2025/",
+    "evidence": [
+      "ccf:BIBM",
+      "conference-deadlines:BIBM",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-blocksys",
+    "title": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
+    "acronym": "BlockSys",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/blocksys",
+    "website": "https://blocksys.info/2025/",
+    "evidence": [
+      "ccf:BlockSys",
+      "conference-deadlines:BlockSys",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-ca",
+    "title": "International Conference on Computer Animation and Social Agents",
+    "acronym": "CASA",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Computer Vision & Multimedia"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/ca",
+    "website": "https://casa2025.sciencesconf.org/",
+    "evidence": [
+      "ccf:CASA",
+      "conference-deadlines:CASA",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cf",
+    "title": "ACM International Conference on Computing Frontiers",
+    "acronym": "CF",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cf",
+    "website": "https://www.computingfrontiers.org/2026/",
+    "evidence": [
+      "ccf:CF",
+      "conference-deadlines:CF",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-chase",
+    "title": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "acronym": "CHASE",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/chase",
+    "website": "https://conferences.computer.org/chase2025/",
+    "evidence": [
+      "ccf:CHASE",
+      "conference-deadlines:CHASE",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cicai",
+    "title": "CAAI International Conference on Artificial Intelligence",
+    "acronym": "CICAI",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cicai",
+    "website": "https://cicai.caai.cn/index.html",
+    "evidence": [
+      "ccf:CICAI",
+      "conference-deadlines:CICAI",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cloud",
+    "title": "ACM Symposium on Cloud Computing",
+    "acronym": "SoCC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cloud",
+    "website": "https://acmsocc.org/2025/",
+    "evidence": [
+      "ccf:SoCC",
+      "conference-deadlines:SoCC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cscloud",
+    "title": "IEEE International Conference on Cyber Security and Cloud Computing",
+    "acronym": "CSCloud",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cscloud",
+    "website": "https://www.cloud-conf.net/cscloud/2025/cscloud/",
+    "evidence": [
+      "ccf:CSCloud",
+      "conference-deadlines:CSCloud",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cvc",
+    "title": "Computer Vision Conference",
+    "acronym": "CVC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cvc",
+    "website": "https://saiconference.com/Conferences/CVC2026",
+    "evidence": [
+      "ccf:CVC",
+      "conference-deadlines:CVC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-cvm",
+    "title": "The international conference on Computational Visual Media",
+    "acronym": "CVM",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Computer Vision & Multimedia"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/cvm",
+    "website": "http://iccvm.org/2025/",
+    "evidence": [
+      "ccf:CVM",
+      "conference-deadlines:CVM",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-dai2",
+    "title": "International Conference on Distributed Artificial Intelligence",
+    "acronym": "DAI",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/dai2",
+    "website": "https://www.adai.ai/dai/2025/index.html",
+    "evidence": [
+      "ccf:DAI",
+      "conference-deadlines:DAI",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-euvip",
+    "title": "European Conference on Visual Information Processing",
+    "acronym": "EUVIP",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/euvip",
+    "website": "https://www.euvip2025.org/",
+    "evidence": [
+      "ccf:EUVIP",
+      "conference-deadlines:EUVIP",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
     "id": "dblp-ftc",
     "title": "Future Technologies Conference",
     "acronym": "FTC",
@@ -12,6 +246,204 @@
     "website": "https://saiconference.com/FTC",
     "evidence": [
       "ccf:FTC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-icaif",
+    "title": "International Conference on AI in Finance",
+    "acronym": "ICAIF",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/icaif",
+    "website": "https://icaif25.org/",
+    "evidence": [
+      "ccf:ICAIF",
+      "conference-deadlines:ICAIF",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-icic",
+    "title": "International Conference on Intelligent Computing",
+    "acronym": "ICIC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/icic",
+    "website": "http://www.ic-icc.cn/2025/index.php",
+    "evidence": [
+      "ccf:ICIC",
+      "conference-deadlines:ICIC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-icvrv",
+    "title": "International Conference on Virtual Reality and Visualization",
+    "acronym": "ICVRV",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Computer Vision & Multimedia"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/icvrv",
+    "website": "https://icvrv2025.aconf.org/",
+    "evidence": [
+      "ccf:ICVRV",
+      "conference-deadlines:ICVRV",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-intellisys",
+    "title": "Intelligent Systems Conference",
+    "acronym": "IntelliSys",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Artificial Intelligence"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/intellisys",
+    "website": "https://saiconference.com/IntelliSys",
+    "evidence": [
+      "ccf:IntelliSys",
+      "conference-deadlines:IntelliSys",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-isbra",
+    "title": "International Symposium on Bioinformatics Research and Applications",
+    "acronym": "ISBRA",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/isbra",
+    "website": "https://www.helsinki.fi/en/conferences/isbra2025",
+    "evidence": [
+      "ccf:ISBRA",
+      "conference-deadlines:ISBRA",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-ispd",
+    "title": "International Symposium on Physical Design",
+    "acronym": "ISPD",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/ispd",
+    "website": "https://web.archive.org/web/20250218065927/https://ispd.cc/ispd2025/index.php",
+    "evidence": [
+      "ccf:ISPD",
+      "conference-deadlines:ISPD",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-itc-asia",
+    "title": "IEEE International Test Conference in Asia",
+    "acronym": "ITC-Asia",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/itc-asia",
+    "website": "https://www.itc-asia.info.hiroshima-cu.ac.jp/2025/",
+    "evidence": [
+      "ccf:ITC-Asia",
+      "conference-deadlines:ITC-Asia",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-msn",
+    "title": "International Conference on Mobility, Sensing and Networking",
+    "acronym": "MSN",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/msn",
+    "website": "https://ieee-msn.org/2025",
+    "evidence": [
+      "ccf:MSN",
+      "conference-deadlines:MSN",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-netys",
+    "title": "The International Conference on Networked Systems",
+    "acronym": "NETYS",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/netys",
+    "website": "https://netys.net/history/netys2025/index.html",
+    "evidence": [
+      "ccf:NETYS",
+      "conference-deadlines:NETYS",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-wasa",
+    "title": "International Conference on Wireless Algorithms, Systems, and Applications",
+    "acronym": "WASA",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/wasa",
+    "website": "http://wasa-conference.org/WASA2025/index.html",
+    "evidence": [
+      "ccf:WASA",
+      "conference-deadlines:WASA",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
+    "id": "dblp-wisa",
+    "title": "Web Information Systems and Applications",
+    "acronym": "WISA",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Data Management & Mining"
+    ],
+    "dblp_url": "https://dblp.org/db/conf/wisa",
+    "website": "https://conf.ccf.org.cn/web/html7/index.html?globalId=m1368277325078204416174626433566&type=1",
+    "evidence": [
+      "ccf:WISA",
+      "conference-deadlines:WISA",
       "feed-curated:ccf"
     ],
     "emerging": true
@@ -53,24 +485,6 @@
       "openreview-verified:aclweb.org/AACL-IJCNLP/2026/Conference",
       "openreview-year:aclweb.org/AACL-IJCNLP/2026/Conference",
       "openreview:aclweb.org/AACL-IJCNLP/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-acs",
-    "title": "Twelfth Annual Conference on Advances in Cognitive Systems",
-    "acronym": "ACS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "http://cogsys.org/conference/2025/",
-    "evidence": [
-      "openreview-verified:cogsys.org/ACS/2025/Conference",
-      "openreview-year:cogsys.org/ACS/2025/Conference",
-      "openreview:cogsys.org/ACS/2025/Conference"
     ],
     "emerging": true
   },
@@ -234,7 +648,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https:/www.aic2026.com",
+    "website": "https://www.aic2026.com",
     "evidence": [
       "openreview-verified:IEEE.org/AIC/2026/Conference",
       "openreview-year:IEEE.org/AIC/2026/Conference",
@@ -329,24 +743,6 @@
       "openreview-verified:icsdweb.aegean.gr/AIRodyssey/2027/Conference",
       "openreview-year:icsdweb.aegean.gr/AIRodyssey/2027/Conference",
       "openreview:icsdweb.aegean.gr/AIRodyssey/2027/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-aitc",
-    "title": "First AI Transparency Conference",
-    "acronym": "AITC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.coairesearch.org/aitc-2026",
-    "evidence": [
-      "openreview-verified:AITC/2026/Conference",
-      "openreview-year:AITC/2026/Conference",
-      "openreview:AITC/2026/Conference"
     ],
     "emerging": true
   },
@@ -510,7 +906,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "artofresearch.aalto.fi",
+    "website": "https://artofresearch.aalto.fi",
     "evidence": [
       "openreview-verified:aalto.fi/AoR/2026/Conference",
       "openreview-year:aalto.fi/AoR/2026/Conference",
@@ -895,24 +1291,6 @@
     "emerging": true
   },
   {
-    "id": "or-cec",
-    "title": "Christian Engineering Conference (CEC) 2026",
-    "acronym": "CEC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://acmsonline.org/2026-acms-conference-calvin/",
-    "evidence": [
-      "openreview-verified:acmsonline.org/ACMS/CEC/2026/Conference",
-      "openreview-year:acmsonline.org/ACMS/CEC/2026/Conference",
-      "openreview:acmsonline.org/ACMS/CEC/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
     "id": "or-chil",
     "title": "Conference on Health, Inference, and Learning",
     "acronym": "CHIL",
@@ -1181,28 +1559,6 @@
     "emerging": true
   },
   {
-    "id": "or-crv",
-    "title": "22nd Conference on Robots and Vision",
-    "acronym": "CRV",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.computerrobotvision.org/",
-    "evidence": [
-      "openreview-verified:computerrobotvision.org/CRV/2026/Conference",
-      "openreview-year:computerrobotvision.org/CRV/2025/Conference",
-      "openreview-year:computerrobotvision.org/CRV/2026/Conference",
-      "openreview-year:computerrobotvision.org/CRV/2027/Conference",
-      "openreview:computerrobotvision.org/CRV/2025/Conference",
-      "openreview:computerrobotvision.org/CRV/2026/Conference",
-      "openreview:computerrobotvision.org/CRV/2027/Conference"
-    ],
-    "emerging": true
-  },
-  {
     "id": "or-cs2italy",
     "title": "Italian Conference on Computational Social Science",
     "acronym": "CS2Italy",
@@ -1432,7 +1788,7 @@
       "Artificial Intelligence"
     ],
     "dblp_url": null,
-    "website": "2027.ecafconference.org",
+    "website": "https://2027.ecafconference.org",
     "evidence": [
       "openreview-verified:ecafconference.org/ECAF/2027/Conference",
       "openreview-year:ecafconference.org/ECAF/2027/Conference",
@@ -1650,7 +2006,7 @@
       "Artificial Intelligence"
     ],
     "dblp_url": null,
-    "website": "2026.ewaf.org",
+    "website": "https://2026.ewaf.org",
     "evidence": [
       "openreview-verified:EWAF.org/2026/Conference",
       "openreview-year:EWAF.org/2026/Conference",
@@ -1953,24 +2309,6 @@
     "emerging": true
   },
   {
-    "id": "or-grabitit",
-    "title": "3rd INTERNATIONAL WORKSHOP \u201cResilient by Design: Organic Food & Farming Systems amid CAP Volatility - Science-Based Pathways for Climate, Nature, and Food\u201d",
-    "acronym": "GRAB-IT.it",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "http://www.grab-it.it/",
-    "evidence": [
-      "openreview-verified:GRAB-IT.it/2026/Conference",
-      "openreview-year:GRAB-IT.it/2026/Conference",
-      "openreview:GRAB-IT.it/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
     "id": "or-haic",
     "title": "The 1st Human\u2013AI Interaction Conference",
     "acronym": "HAIC",
@@ -2088,7 +2426,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "iaseai.org",
+    "website": "https://iaseai.org",
     "evidence": [
       "openreview-verified:IASEAI.org/2027/Conference",
       "openreview-year:IASEAI.org/2027/Conference",
@@ -2111,24 +2449,6 @@
       "openreview-verified:IATL.org/2026/Conference",
       "openreview-year:IATL.org/2026/Conference",
       "openreview:IATL.org/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-ic",
-    "title": "37\u00e8mes journ\u00e9es francophones d\u2019Ing\u00e9nierie des Connaissances",
-    "acronym": "IC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://pfia26.cril.fr/conf%C3%A9rences/ic/",
-    "evidence": [
-      "openreview-verified:cnrs.fr/IC/2026/Conference",
-      "openreview-year:cnrs.fr/IC/2026/Conference",
-      "openreview:cnrs.fr/IC/2026/Conference"
     ],
     "emerging": true
   },
@@ -2169,26 +2489,6 @@
       "openreview-year:IEEE.org/ICACI/2026/Conference",
       "openreview:IEEE.org/ICACI/2025/Conference",
       "openreview:IEEE.org/ICACI/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-icais",
-    "title": "ICAIS",
-    "acronym": "ICAIS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": null,
-    "evidence": [
-      "openreview-verified:ICAIS.cc/2025/Conference",
-      "openreview-year:ICAIS.cc/2025/Conference",
-      "openreview-year:bza.edu.cn/Beijing_Zhongguancun_Academy/ICAIS/2026/Conference",
-      "openreview:ICAIS.cc/2025/Conference",
-      "openreview:bza.edu.cn/Beijing_Zhongguancun_Academy/ICAIS/2026/Conference"
     ],
     "emerging": true
   },
@@ -2261,8 +2561,10 @@
       "openreview-verified:iccp-conference.org/ICCP/2025/Conference",
       "openreview-year:iccp-conference.org/ICCP/2025/Conference",
       "openreview-year:iccp-conference.org/ICCP/2026/Conference",
+      "openreview-year:iccp-conference.org/ICCP/2027/Conference",
       "openreview:iccp-conference.org/ICCP/2025/Conference",
-      "openreview:iccp-conference.org/ICCP/2026/Conference"
+      "openreview:iccp-conference.org/ICCP/2026/Conference",
+      "openreview:iccp-conference.org/ICCP/2027/Conference"
     ],
     "emerging": true
   },
@@ -2299,24 +2601,6 @@
       "openreview-verified:IEEE.org/ICDL/2026/Conference",
       "openreview-year:IEEE.org/ICDL/2026/Conference",
       "openreview:IEEE.org/ICDL/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-icem",
-    "title": "Sixteenth International Conference on Ecomaterials Abstract Submission",
-    "acronym": "ICEM",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.icem16.kmutt.ac.th",
-    "evidence": [
-      "openreview-verified:ICEM/2025/Conference",
-      "openreview-year:ICEM/2025/Conference",
-      "openreview:ICEM/2025/Conference"
     ],
     "emerging": true
   },
@@ -2379,24 +2663,6 @@
       "openreview:IEEE.org/ICICIP/2025/Conference",
       "openreview:IEEE.org/ICICIP/2026/Conference",
       "openreview:IEEE.org/ICICIP/2027/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-icict",
-    "title": "The 10th International Conference on Information and Computer Technologies",
-    "acronym": "ICICT",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://icict.org/",
-    "evidence": [
-      "openreview-verified:ICICT.org/2027/Conference",
-      "openreview-year:ICICT.org/2027/Conference",
-      "openreview:ICICT.org/2027/Conference"
     ],
     "emerging": true
   },
@@ -2718,7 +2984,7 @@
   },
   {
     "id": "or-imol",
-    "title": "Seventh International Workshop on Intrinsically Motivated Open-ended Learning",
+    "title": "IMOL",
     "acronym": "IMOL",
     "rank": "Unranked",
     "for_codes": [],
@@ -2726,7 +2992,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://imol2025.github.io/",
+    "website": null,
     "evidence": [
       "openreview-verified:IMOL/2025/Conference",
       "openreview-year:IMOL/2025/Conference",
@@ -3058,7 +3324,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "kolkom26.zib.de",
+    "website": "https://kolkom26.zib.de",
     "evidence": [
       "openreview-verified:KolKom/2026/Conference",
       "openreview-year:KolKom/2026/Conference",
@@ -3190,7 +3456,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "lcr2026.ff.cuni.cz",
+    "website": "https://lcr2026.ff.cuni.cz",
     "evidence": [
       "openreview-verified:learnercorpusassociation.org/LCR/2026/Conference",
       "openreview-year:learnercorpusassociation.org/LCR/2026/Conference",
@@ -3545,24 +3811,6 @@
     "emerging": true
   },
   {
-    "id": "or-mlmi",
-    "title": "17th International Conference on Machine Learning in Medical Imaging",
-    "acronym": "MLMI",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://sites.google.com/view/mlmi2026",
-    "evidence": [
-      "openreview-verified:MLMI/2026/Conference",
-      "openreview-year:MLMI/2026/Conference",
-      "openreview:MLMI/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
     "id": "or-mole",
     "title": "Mathematics of Language Everywhere 2026",
     "acronym": "MOLe",
@@ -3672,7 +3920,7 @@
   },
   {
     "id": "or-ner",
-    "title": "IEEE-EMBS International Conference on Neural Engineering (NER)",
+    "title": "NER",
     "acronym": "NER",
     "rank": "Unranked",
     "for_codes": [],
@@ -3680,7 +3928,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://www.embs.org/event/13th-international-conference-on-neural-engineering-ner/",
+    "website": null,
     "evidence": [
       "openreview-verified:IEEE.org/EMBS/NER/2027/Conference",
       "openreview-year:IEEE.org/EMBS/NER/2027/Conference",
@@ -3911,26 +4159,6 @@
       "openreview-verified:NSIA/2026/Conference",
       "openreview-year:NSIA/2026/Conference",
       "openreview:NSIA/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-oasis",
-    "title": "OASIS",
-    "acronym": "OASIS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": null,
-    "evidence": [
-      "openreview-verified:cnrs.fr/OASIS/2025/Conference",
-      "openreview-year:cnrs.fr/OASIS/2025/Conference",
-      "openreview-year:cnrs.fr/OASIS/2026/Conference",
-      "openreview:cnrs.fr/OASIS/2025/Conference",
-      "openreview:cnrs.fr/OASIS/2026/Conference"
     ],
     "emerging": true
   },
@@ -4355,28 +4583,6 @@
       "openreview-verified:RSLA/2026/Conference",
       "openreview-year:RSLA/2026/Conference",
       "openreview:RSLA/2026/Conference"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "or-rss",
-    "title": "RSS",
-    "acronym": "RSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": null,
-    "evidence": [
-      "openreview-verified:roboticsfoundation.org/RSS/2026/Conference",
-      "openreview-year:roboticsfoundation.org/RSS/2025/Conference",
-      "openreview-year:roboticsfoundation.org/RSS/2026/Conference",
-      "openreview-year:roboticsfoundation.org/RSS/2027/Conference",
-      "openreview:roboticsfoundation.org/RSS/2025/Conference",
-      "openreview:roboticsfoundation.org/RSS/2026/Conference",
-      "openreview:roboticsfoundation.org/RSS/2027/Conference"
     ],
     "emerging": true
   },
@@ -5150,7 +5356,7 @@
   },
   {
     "id": "or-valistad",
-    "title": "1st Workshop on Validating Social Text-as-Data Methods",
+    "title": "ValiSTAD",
     "acronym": "ValiSTAD",
     "rank": "Unranked",
     "for_codes": [],
@@ -5158,7 +5364,7 @@
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://sites.google.com/view/valistad2025icwsm",
+    "website": null,
     "evidence": [
       "openreview-verified:icwsm.org/ValiSTAD/2025/Conference",
       "openreview-year:icwsm.org/ValiSTAD/2025/Conference",
@@ -5367,23 +5573,6 @@
     "emerging": true
   },
   {
-    "id": "pc-acmsatcps",
-    "title": "ACM Workshop on Secure and Trustworthy Cyber Physical Systems",
-    "acronym": "ACM SaT-CPS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://sites.google.com/view/sat-cps2026/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:ACM SaT-CPS"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-acmturc",
     "title": "ACM Turing Award Celebration Conference - China",
     "acronym": "ACM TURC",
@@ -5401,19 +5590,19 @@
     "emerging": true
   },
   {
-    "id": "pc-acnsisc",
-    "title": "ACNS Workshop on Intelligent and Secure Computing",
-    "acronym": "ACNS-ISC",
+    "id": "pc-adhocnets",
+    "title": "EAI International Conference on Ad Hoc Networks",
+    "acronym": "ADHOCNETS",
     "rank": "Unranked",
     "for_codes": [],
     "categories": [
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://acns-isc.github.io/2026/index.html",
+    "website": "https://adhocnets.eai-conferences.org/2025/",
     "evidence": [
       "feed-curated:sec-deadlines",
-      "sec-deadlines:ACNS-ISC"
+      "sec-deadlines:ADHOCNETS"
     ],
     "emerging": true
   },
@@ -5435,53 +5624,19 @@
     "emerging": true
   },
   {
-    "id": "pc-aiccps",
-    "title": "International Workshop on Artificial Intelligence, Cyber and Cyber-Physical Security",
-    "acronym": "AI&CCPS",
+    "id": "pc-africacrypt",
+    "title": "International Conference on Cryptography Africa",
+    "acronym": "AfricaCrypt",
     "rank": "Unranked",
     "for_codes": [],
     "categories": [
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://www.ares-conference.eu/aiccps",
+    "website": "https://africacrypt2027.ci/call-for-papers",
     "evidence": [
       "feed-curated:sec-deadlines",
-      "sec-deadlines:AI&CCPS"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-aihws",
-    "title": "ACNS Workshop on Artificial Intelligence in Hardware Security",
-    "acronym": "AIHWS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "http://aihws2026.aisylab.com/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:AIHWS"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-aiots",
-    "title": "International Workshop on Artificial Intelligence and IoT Security",
-    "acronym": "AIoTS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://aiots26.github.io/main/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:AIoTS"
+      "sec-deadlines:AfricaCrypt"
     ],
     "emerging": true
   },
@@ -5520,40 +5675,6 @@
     "emerging": true
   },
   {
-    "id": "pc-apkc",
-    "title": "ACM ASIA Public-Key Cryptography Workshop",
-    "acronym": "APKC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:APKC"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-apnet",
-    "title": "Asia-Pacific Workshop on Networking",
-    "acronym": "APNet",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/apnet/index.html",
-    "website": "https://conferences.sigcomm.org/events/apnet2025/",
-    "evidence": [
-      "ccf:APNet",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-appt",
     "title": "International Symposium on Advanced Parallel Programming Technologies",
     "acronym": "APPT",
@@ -5566,40 +5687,6 @@
     "website": "https://www.appt-conference.com/2025",
     "evidence": [
       "ccf:APPT",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-apsys",
-    "title": "ACM SIGOPS Asia-Pacific Workshop on Systems",
-    "acronym": "APSys",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/apsys/index.html",
-    "website": "https://apsys2025.github.io/",
-    "evidence": [
-      "ccf:APSys",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-asap",
-    "title": "IEEE International Conference on Application-Specific Systems, Architectures, and Processors",
-    "acronym": "ASAP",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/asap/index.html",
-    "website": "https://2025.asap-conf.org/",
-    "evidence": [
-      "ccf:ASAP",
       "feed-curated:ccf"
     ],
     "emerging": true
@@ -5622,23 +5709,6 @@
     "emerging": true
   },
   {
-    "id": "pc-b4ti",
-    "title": "International Workshop on Blockchain for Decentralized Trust and Digital Identity",
-    "acronym": "B4TI",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://bcca-conference.org/2026/Workshops/B4TI.php",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:B4TI"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-cascade",
     "title": "Constructive Approaches for Security Analysis and Design of Embedded Systems",
     "acronym": "CASCADE",
@@ -5656,53 +5726,19 @@
     "emerging": true
   },
   {
-    "id": "pc-cbt",
-    "title": "International Workshop on Cryptocurrencies and Blockchain Technology",
-    "acronym": "CBT",
+    "id": "pc-cc",
+    "title": "IMA International Conference on Cryptography and Coding",
+    "acronym": "C&C",
     "rank": "Unranked",
     "for_codes": [],
     "categories": [
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "http://cbtworkshop.org/",
+    "website": "https://ima.org.uk/28271/20th-ima-international-conference-on-cryptography-and-coding/",
     "evidence": [
       "feed-curated:sec-deadlines",
-      "sec-deadlines:CBT"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cccg",
-    "title": "Canadian Conference on Computational Geometry",
-    "acronym": "CCCG",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Computer Vision & Multimedia"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/cccg/index.html",
-    "website": "https://sites.google.com/view/cccgwads-2025/cccg-2025",
-    "evidence": [
-      "ccf:CCCG",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-ccsw",
-    "title": "The ACM Cloud Computing Security Workshop",
-    "acronym": "CCSW",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://ccsw.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CCSW"
+      "sec-deadlines:C&C"
     ],
     "emerging": true
   },
@@ -5724,40 +5760,6 @@
     "emerging": true
   },
   {
-    "id": "pc-cic",
-    "title": "IACR Communications in Cryptology",
-    "acronym": "CiC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://cic.iacr.org/page/callforpapers",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CiC"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cimss",
-    "title": "International Workshop on Critical Infrastructure and Maritime Systems Security",
-    "acronym": "CIMSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://cimss2027.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CIMSS"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-clef",
     "title": "Conference and Labs of the Evaluation Forum",
     "acronym": "CLEF",
@@ -5771,23 +5773,6 @@
     "evidence": [
       "ccf:CLEF",
       "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cloudresiot",
-    "title": "International Workshop on Cloud Resilience for the Internet of Things",
-    "acronym": "CloudResIOT",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.cloudresiot.com/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CloudResIOT"
     ],
     "emerging": true
   },
@@ -5860,176 +5845,6 @@
     "emerging": true
   },
   {
-    "id": "pc-cpra",
-    "title": "International Workshop on Cybersecurity and Privacy Risk Assessments",
-    "acronym": "CPRA",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/cpra",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CPRA"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cpsiotsec",
-    "title": "The Joint Workshop on CPS & IoT Security and Privacy",
-    "acronym": "CPSIoTSec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://sites.google.com/view/cpsiotsec2026",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CPSIoTSec"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cpss",
-    "title": "ACM Cyber-Physical System Security Workshop",
-    "acronym": "CPSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://cpss26.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CPSS"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cpssec",
-    "title": "10th IEEE International Workshop on Cyber-Physical Systems Security",
-    "acronym": "CPS-Sec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://spritz.math.unipd.it/events/2025/CPS-Sec2025/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CPS-Sec"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cscs",
-    "title": "Cyber Security in Cars Workshop",
-    "acronym": "CSCS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://acm-cscs.org",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CSCS"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cset",
-    "title": "Cyber Security Experimentation and Test Workshop",
-    "acronym": "CSET",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://cset25.isi.edu/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CSET"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cuing",
-    "title": "International Workshop on Cyber Use of Information Hiding",
-    "acronym": "CUING",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/cuing",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CUING"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cvc",
-    "title": "Computer Vision Conference",
-    "acronym": "CVC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Artificial Intelligence"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/cvc/index.html",
-    "website": "https://saiconference.com/Conferences/CVC2026",
-    "evidence": [
-      "ccf:CVC",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-cyrestrust",
-    "title": "International Workshop on Applied Trust and Cyber Resilience",
-    "acronym": "CyResTrust",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/cyrestrust",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:CyResTrust"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-data4softsec",
-    "title": "The 1st Workshop on Datasets for Software Security",
-    "acronym": "Data4SoftSec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://data4softsec26.ieee-security.org",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:Data4SoftSec"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-dcsci",
     "title": "International Conference on Design of Cyber-Secure Critical Infrastructure",
     "acronym": "DCS-CI",
@@ -6081,57 +5896,6 @@
     "emerging": true
   },
   {
-    "id": "pc-dfrws",
-    "title": "Digital Forensic Research Workshop",
-    "acronym": "DFRWS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/dfrws/index.html",
-    "website": "https://dfrws.org/conferences/dfrws-eu-2025/",
-    "evidence": [
-      "ccf:DFRWS",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-dfrwsapac",
-    "title": "Digital Forensic Research Workshop Asia Pacific",
-    "acronym": "DFRWS APAC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/di/index.html",
-    "website": "https://dfrws.org/conferences/dfrws-apac-2025/",
-    "evidence": [
-      "ccf:DFRWS APAC",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-dpm",
-    "title": "Data Privacy Management International Workshop",
-    "acronym": "DPM",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://deic.uab.cat/dpm/dpm2026/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:DPM"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-dsc",
     "title": "IEEE Conference on Dependable and Secure Computing",
     "acronym": "DSC",
@@ -6166,23 +5930,6 @@
     "emerging": true
   },
   {
-    "id": "pc-edid",
-    "title": "International Workshop on Emerging Digital Identities",
-    "acronym": "EDId",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/edid",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:EDId"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-egsr",
     "title": "Eurographics Symposium on Rendering",
     "acronym": "EGSR",
@@ -6196,23 +5943,6 @@
     "evidence": [
       "ccf:EGSR",
       "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-energysp",
-    "title": "ACM SIGEnergy Workshop on Cybersecurity and Privacy of Energy Systems",
-    "acronym": "EnergySP",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://energysp.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:EnergySP"
     ],
     "emerging": true
   },
@@ -6251,23 +5981,6 @@
     "emerging": true
   },
   {
-    "id": "pc-eurosec",
-    "title": "European Workshop on Systems Security",
-    "acronym": "EuroSec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://eurosec-workshop.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:EuroSec"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-eurousec",
     "title": "European Symposium on Usable Security",
     "acronym": "EuroUSEC",
@@ -6285,36 +5998,19 @@
     "emerging": true
   },
   {
-    "id": "pc-eusipco",
-    "title": "European Signal Processing Conference",
-    "acronym": "EUSIPCO",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Computer Vision & Multimedia"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/eusipco/index.html",
-    "website": "https://eusipco2025.org/",
-    "evidence": [
-      "ccf:EUSIPCO",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-fl",
-    "title": "International Workshop on Secure and Efficient Federated Learning",
-    "acronym": "FL",
+    "id": "pc-fps",
+    "title": "International Symposium on Foundations & Practice of Security",
+    "acronym": "FPS",
     "rank": "Unranked",
     "for_codes": [],
     "categories": [
       "General & Interdisciplinary CS"
     ],
     "dblp_url": null,
-    "website": "https://federated-learning.org/fl-asiaccs-2026/",
+    "website": "https://fps2026.uqo.ca/",
     "evidence": [
       "feed-curated:sec-deadlines",
-      "sec-deadlines:FL"
+      "sec-deadlines:FPS"
     ],
     "emerging": true
   },
@@ -6336,23 +6032,6 @@
     "emerging": true
   },
   {
-    "id": "pc-fuzzing",
-    "title": "International Fuzzing Workshop",
-    "acronym": "FUZZING",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://fuzzing-workshop.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:FUZZING"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-glsvlsi",
     "title": "Great Lakes Symposium on VLSI",
     "acronym": "GLSVLSI",
@@ -6370,23 +6049,6 @@
     "emerging": true
   },
   {
-    "id": "pc-grasec",
-    "title": "International Workshop on Graph-based Approaches for CyberSecurity",
-    "acronym": "GRASEC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/grasec",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:GRASEC"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-hasp",
     "title": "Hardware and Architectural Support for Security and Privacy",
     "acronym": "HASP",
@@ -6400,23 +6062,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:HASP"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-hicss",
-    "title": "Hawaii International Conference on System Sciences",
-    "acronym": "HICSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Human-Computer Interaction"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/hicss/index.html",
-    "website": "https://hicss.hawaii.edu/",
-    "evidence": [
-      "ccf:HICSS",
-      "feed-curated:ccf"
     ],
     "emerging": true
   },
@@ -6451,23 +6096,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:HOST"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-hotstorage",
-    "title": "ACM Workshop on Hot Topics in Storage and File Systems",
-    "acronym": "HotStorage",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/hotstorage/index.html",
-    "website": "https://www.hotstorage.org/2025/",
-    "evidence": [
-      "ccf:HotStorage",
-      "feed-curated:ccf"
     ],
     "emerging": true
   },
@@ -6540,23 +6168,6 @@
     "emerging": true
   },
   {
-    "id": "pc-icss",
-    "title": "Industrial Control System Security Workshop",
-    "acronym": "ICSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.acsac.org/2026/workshops/icss/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:ICSS"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-ifipsc",
     "title": "IFIP Summer School on Privacy and Identity Management",
     "acronym": "IFIPSC",
@@ -6582,28 +6193,11 @@
     "categories": [
       "Cybersecurity & Privacy"
     ],
-    "dblp_url": "https://dblp.org/db/conf/NO DBLP/index.html",
+    "dblp_url": null,
     "website": "https://www.ifip119.org/Conferences/",
     "evidence": [
       "ccf:IFIP WG 11.9",
       "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-ifipwndss",
-    "title": "IFIP International Workshop on Network and Distributed Systems Security",
-    "acronym": "IFIP WNDSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://ifiptc11.org/wg114-events/wg114-workshop",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:IFIP WNDSS"
     ],
     "emerging": true
   },
@@ -6676,23 +6270,6 @@
     "emerging": true
   },
   {
-    "id": "pc-ispd",
-    "title": "International Symposium on Physical Design",
-    "acronym": "ISPD",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/ispd/index.html",
-    "website": "https://web.archive.org/web/20250218065927/https://ispd.cc/ispd2025/index.php",
-    "evidence": [
-      "ccf:ISPD",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-itasec",
     "title": "Italian Conference on Cybersecurity",
     "acronym": "ITASEC",
@@ -6710,6 +6287,24 @@
     "emerging": true
   },
   {
+    "id": "pc-jcc",
+    "title": "International Conference on JointCloud Computing",
+    "acronym": "JCC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "Distributed Systems & Networks"
+    ],
+    "dblp_url": null,
+    "website": "https://jointcloud.cloud",
+    "evidence": [
+      "ccf:JCC",
+      "conference-deadlines:JCC",
+      "feed-curated:ccf"
+    ],
+    "emerging": true
+  },
+  {
     "id": "pc-latincrypt",
     "title": "International Conference on Cryptology and Information Security in Latin America",
     "acronym": "LATINCRYPT",
@@ -6723,23 +6318,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:LATINCRYPT"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-lightsec",
-    "title": "International Workshop on Lightweight Cryptography for Security and Privacy",
-    "acronym": "LightSEC",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://lightsec2026.com/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:LightSEC"
     ],
     "emerging": true
   },
@@ -6863,23 +6441,6 @@
     "emerging": true
   },
   {
-    "id": "pc-nordsec",
-    "title": "Nordic Conference on Secure IT Systems",
-    "acronym": "NordSec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "http://nordsec2026.dk/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:NordSec"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-nsssocialsec",
     "title": "International Conference on Network and System Security and International Symposium on Security and Privacy in Social Networks and Big Data",
     "acronym": "NSS-SocialSec",
@@ -6910,23 +6471,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:PQQS"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-pqreadysec",
-    "title": "International Workshop on Post-Quantum Cybersecurity Readiness and Migration",
-    "acronym": "PQ-ReadySec",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/pq-readysec",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:PQ-ReadySec"
     ],
     "emerging": true
   },
@@ -6982,23 +6526,6 @@
     "emerging": true
   },
   {
-    "id": "pc-rdgpt",
-    "title": "International Workshop on Responsible Data Governance, Privacy, and Digital Transformation",
-    "acronym": "RDGPT",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/rdgpt",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:RDGPT"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-risc",
     "title": "IEEE International Conference on Resilience and Integrated Security for Space and Critical Systems",
     "acronym": "RISC",
@@ -7012,57 +6539,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:RISC"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-rss",
-    "title": "Robotics Science and Systems",
-    "acronym": "RSS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Artificial Intelligence"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/rss/index.html",
-    "website": "https://roboticsconference.org/2025/",
-    "evidence": [
-      "ccf:RSS",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-safeml",
-    "title": "International Workshop on Secure, Accountable, and Verifiable Machine Learning",
-    "acronym": "SAFE-ML",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://conf.researchr.org/home/icst-2026/safe-ml-2026",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SAFE-ML"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-safethings",
-    "title": "IEEE/ACM Workshop on the Internet of Safe Things",
-    "acronym": "SafeThings",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://safethings25.ieee-security.org/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SafeThings"
     ],
     "emerging": true
   },
@@ -7118,23 +6594,6 @@
     "emerging": true
   },
   {
-    "id": "pc-sci",
-    "title": "ACNS Workshop on Secure Cryptographic Implementation",
-    "acronym": "SCI",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://acns-sci.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SCI"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-scisec",
     "title": "International Conference on Science of Cyber Security",
     "acronym": "SciSec",
@@ -7186,6 +6645,23 @@
     "emerging": true
   },
   {
+    "id": "pc-secitc",
+    "title": "International Conference on Security for Information Technology and Communications",
+    "acronym": "SECITC",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://secitc.eu/",
+    "evidence": [
+      "feed-curated:sec-deadlines",
+      "sec-deadlines:SECITC"
+    ],
+    "emerging": true
+  },
+  {
     "id": "pc-securityforspacesystems",
     "title": "ESA Security for Space Systems Conference",
     "acronym": "Security for Space Systems",
@@ -7203,40 +6679,6 @@
     "emerging": true
   },
   {
-    "id": "pc-sensorssp",
-    "title": "International Workshop on Security and Privacy of Sensing Systems",
-    "acronym": "Sensors S&P",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://emtechlab.github.io/sensors-security-privacy-workshop/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:Sensors S&P"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-serim",
-    "title": "International Workshop on Security and Risk in Identity Management",
-    "acronym": "SeRIM",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://st.fbk.eu/events/SeRIM2026/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SeRIM"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-sigirap",
     "title": "International ACM SIGIR Conference on Information Retrieval in the Asia Pacific",
     "acronym": "SIGIR-AP",
@@ -7249,40 +6691,6 @@
     "website": "https://www.sigir-ap.org/sigir-ap-2025/",
     "evidence": [
       "ccf:SIGIR-AP",
-      "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-simla",
-    "title": "International Workshop on Security in Machine Learning and its Applications",
-    "acronym": "SiMLA",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://simlaacns.github.io/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SiMLA"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-slt",
-    "title": "IEEE Spoken Language Technology (SLT) Workshop",
-    "acronym": "SLT",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Computer Vision & Multimedia"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/slt/index.html",
-    "website": "https://attend.ieee.org/slt-2026/",
-    "evidence": [
-      "ccf:SLT",
       "feed-curated:ccf"
     ],
     "emerging": true
@@ -7322,57 +6730,6 @@
     "emerging": true
   },
   {
-    "id": "pc-spaiml",
-    "title": "2nd International Workshop on Security and Privacy-Preserving AI/ML",
-    "acronym": "SPAIML",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://spaiml.com/2027",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SPAIML"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-spetvid",
-    "title": "International Workshop on Security and/or Privacy Enhancing Technologies for Multimodal Data",
-    "acronym": "SPETViD",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/spetvid",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SPETViD"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-ssr",
-    "title": "Security Standardisation Research Conference",
-    "acronym": "SSR",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://ssresearch26.umbc.edu/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:SSR"
-    ],
-    "emerging": true
-  },
-  {
     "id": "pc-takedown",
     "title": "ACM Technical Analysis and Knowledge Exchange on Disrupting Online Criminal Networks",
     "acronym": "TAKEDOWN",
@@ -7386,23 +6743,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:TAKEDOWN"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-tdi",
-    "title": "International Workshop on Trends in Digital Identity",
-    "acronym": "TDI",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://st.fbk.eu/events/TDI2026/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:TDI"
     ],
     "emerging": true
   },
@@ -7441,6 +6781,23 @@
     "emerging": true
   },
   {
+    "id": "pc-vehiclesec",
+    "title": "USENIX Symposium on Vehicle Security and Privacy",
+    "acronym": "VehicleSec",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://www.usenix.org/conference/vehiclesec27",
+    "evidence": [
+      "feed-curated:sec-deadlines",
+      "sec-deadlines:VehicleSec"
+    ],
+    "emerging": true
+  },
+  {
     "id": "pc-whc",
     "title": "IEEE World Haptics Conference",
     "acronym": "WHC",
@@ -7454,41 +6811,6 @@
     "evidence": [
       "ccf:WHC",
       "feed-curated:ccf"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-wicon",
-    "title": "International Wireless Internet Conference",
-    "acronym": "WiCON",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "Distributed Systems & Networks"
-    ],
-    "dblp_url": "https://dblp.org/db/conf/wicon/index.html",
-    "website": "https://wicon.eai-conferences.org/2025/",
-    "evidence": [
-      "ccf:WiCON",
-      "feed-curated:ccf",
-      "sec-deadlines:WICON"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-wifs",
-    "title": "IEEE International Workshop on Information Forensics and Security",
-    "acronym": "WIFS",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://wifs2026.utt.fr/",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:WIFS"
     ],
     "emerging": true
   },
@@ -7523,23 +6845,6 @@
     "evidence": [
       "feed-curated:sec-deadlines",
       "sec-deadlines:WOOT"
-    ],
-    "emerging": true
-  },
-  {
-    "id": "pc-wsdf",
-    "title": "International Workshop on Digital Forensics",
-    "acronym": "WSDF",
-    "rank": "Unranked",
-    "for_codes": [],
-    "categories": [
-      "General & Interdisciplinary CS"
-    ],
-    "dblp_url": null,
-    "website": "https://www.ares-conference.eu/wsdf",
-    "evidence": [
-      "feed-curated:sec-deadlines",
-      "sec-deadlines:WSDF"
     ],
     "emerging": true
   }

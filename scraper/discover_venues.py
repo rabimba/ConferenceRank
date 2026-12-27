@@ -20,8 +20,16 @@ from pathlib import Path
 
 import requests
 
-from venue_match import DEFAULT_CATEGORY, acr_from_group_id, area_to_categories, norm_acr, resolve_venue
+from venue_match import (
+    DEFAULT_CATEGORY, _dblp_slug, acr_from_group_id, area_to_categories, norm_acr, resolve_venue,
+)
 import fetch_deadlines as fd
+
+WORKSHOP_RE = re.compile(r"\bworkshops?\b", re.I)
+
+
+def _is_workshop_title(title: str | None) -> bool:
+    return bool(WORKSHOP_RE.search(title or ""))
 
 D = Path(__file__).parent / "data"
 OUT = D / "discovered_venues.json"
@@ -88,7 +96,7 @@ def _openreview_group_ok(gid: str, cand: dict) -> str | None:
         has_pc = bool((content.get("program_chairs_id") or {}).get("value"))
         if not (website and has_pc):
             return None
-        cand["website"] = website
+        cand["website"] = fd.clean_cfp_url(website)
         full_title = (content.get("title") or {}).get("value")
         if full_title:
             cand["title"] = full_title
@@ -158,7 +166,7 @@ def _default_verify(candidate: dict) -> str | None:
     return _dblp_openalex_verify(candidate)
 
 
-def discover(candidates, blocked, existing, verify_fn) -> list[dict]:
+def discover(candidates, blocked, existing, verify_fn, core: list[dict] | None = None) -> list[dict]:
     blocked_set = set()
     for b in blocked:
         raw = b.get("acronym", "") if isinstance(b, dict) else b
@@ -166,13 +174,20 @@ def discover(candidates, blocked, existing, verify_fn) -> list[dict]:
             blocked_set.add(norm_acr(raw))
     by_id = {v["id"]: dict(v) for v in existing}
 
+    # Sanitize existing records (clean bad DBLP slugs & URLs)
+    for rec in by_id.values():
+        if rec.get("dblp_url") and not _dblp_slug(rec["dblp_url"]):
+            rec["dblp_url"] = None
+        if rec.get("website"):
+            rec["website"] = fd.clean_cfp_url(rec["website"])
+
     for cand in candidates:
         acr = norm_acr(cand.get("acronym", ""))
         if len(acr) < 2 or acr in blocked_set:
             continue
         title = cand.get("title") or cand.get("acronym", "")
         # workshops are not conference venues
-        if title.strip().lower().startswith("workshop"):
+        if _is_workshop_title(title):
             continue
         if cand["id"] in by_id:
             # union evidence
@@ -181,11 +196,17 @@ def discover(candidates, blocked, existing, verify_fn) -> list[dict]:
                 if ev not in merged.get("evidence", []):
                     merged.setdefault("evidence", []).append(ev)
             for field in ("title", "website", "dblp"):
-                if not merged.get(field) and cand.get(field):
-                    merged[field] = cand[field]
-                elif (field == "dblp" and isinstance(cand.get(field), str) and cand["dblp"].startswith("http")
-                      and isinstance(merged.get("dblp"), str) and not merged["dblp"].startswith("http")):
-                    merged["dblp"] = cand["dblp"]  # upgrade bare slug to full URL
+                val = cand.get(field)
+                if field == "website":
+                    val = fd.clean_cfp_url(val)
+                if field == "dblp" and val and not _dblp_slug(val):
+                    val = None
+                target_field = "dblp_url" if field == "dblp" else field
+                if not merged.get(target_field) and val:
+                    merged[target_field] = val
+                elif (field == "dblp" and isinstance(val, str) and val.startswith("http")
+                      and isinstance(merged.get("dblp_url"), str) and not merged["dblp_url"].startswith("http")):
+                    merged["dblp_url"] = val  # upgrade bare slug to full URL
             if cand.get("areas"):
                 cats = sorted(set(merged.get("categories") or []) |
                               set(area_to_categories(cand["areas"])))
@@ -197,6 +218,12 @@ def discover(candidates, blocked, existing, verify_fn) -> list[dict]:
         if not evidence:
             print(f"discover: unverified, dropped: {cand['id']}")
             continue
+        # OpenReview verification populates cand["title"]; re-check workshop filter.
+        if _is_workshop_title(cand.get("title")):
+            continue
+        dblp_val = cand.get("dblp")
+        if dblp_val and not _dblp_slug(dblp_val):
+            dblp_val = None
         rec = {
             "id": cand["id"],
             "title": cand.get("title") or cand.get("acronym", ""),
@@ -204,21 +231,26 @@ def discover(candidates, blocked, existing, verify_fn) -> list[dict]:
             "rank": "Unranked",
             "for_codes": [],
             "categories": area_to_categories(cand.get("areas") or []),
-            "dblp_url": cand.get("dblp"),
-            "website": cand.get("website"),
+            "dblp_url": dblp_val,
+            "website": fd.clean_cfp_url(cand.get("website")),
             "evidence": list(cand.get("evidence", [])) + [evidence],
             "emerging": True,
         }
         by_id[cand["id"]] = rec
 
-    # the denylist also removes already-admitted venues (the removal mechanism)
-    return [
-        dict(v, evidence=sorted(v.get("evidence", [])))
-        for k, v in sorted(by_id.items())
-        if norm_acr(v.get("acronym", "")) not in blocked_set
-        and len(norm_acr(v.get("acronym", ""))) >= 2
-        and not (v.get("title") or "").strip().lower().startswith("workshop")
-    ]
+    # the denylist (and CORE resolution) also removes already-admitted duplicates/workshops
+    out = []
+    for k, v in sorted(by_id.items()):
+        if norm_acr(v.get("acronym", "")) in blocked_set:
+            continue
+        if len(norm_acr(v.get("acronym", ""))) < 2:
+            continue
+        if _is_workshop_title(v.get("title")):
+            continue
+        if core and resolve_venue(v.get("title", ""), v.get("acronym", ""), v.get("dblp_url"), core):
+            continue
+        out.append(dict(v, evidence=sorted(v.get("evidence", []))))
+    return out
 
 
 def _absorb_into_emerging(venue: dict, areas: list[str], dblp: str | None = None):
@@ -263,17 +295,14 @@ def _harvest(core, extra) -> list[dict]:
                 if hit.get("emerging"):
                     _absorb_into_emerging(hit, e.get("areas") or [], dblp)
                 continue  # belongs to the CORE/emerging deadline pipeline
-            # ccfddl sometimes stores the bare DBLP slug ("dblp: mlsys")
-            if dblp and not dblp.startswith("http"):
-                dblp = f"https://dblp.org/db/conf/{dblp.strip().lower()}"
-            slug = ""
-            if dblp:
-                m = re.search(r"dblp\.org/(?:db/)?conf/([^/?#]+)/?$", dblp)
-                slug = m.group(1).lower() if m else ""
+            # ccfddl sometimes stores the bare DBLP slug ("dblp: mlsys") or placeholders ("N", "NO DBLP")
+            slug = _dblp_slug(dblp or "")
+            dblp = f"https://dblp.org/db/conf/{slug}" if slug else None
             cid = f"dblp-{slug}" if slug else (f"pc-{norm_acr(acr)}" if norm_acr(acr) else "")
             if not cid:
                 continue
-            if not (dblp or e.get("cfp_url")):
+            website = fd.clean_cfp_url(e.get("cfp_url"))
+            if not (dblp or website):
                 continue
             src = e.get("source", "")
             areas = set(e.get("areas") or [])
@@ -283,13 +312,15 @@ def _harvest(core, extra) -> list[dict]:
                 prev["areas"] = sorted(set(prev["areas"]) | areas)
                 if len(title) > len(prev["title"]):
                     prev["title"] = title
+                if not prev.get("website") and website:
+                    prev["website"] = website
                 tag = f"{src}:{acr}"
                 if tag not in prev["evidence"]:
                     prev["evidence"].append(tag)
                 continue
             by_cid[cid] = {
                 "id": cid, "acronym": acr, "title": title, "dblp": dblp,
-                "website": e.get("cfp_url"),
+                "website": website,
                 "evidence": [f"{src}:{acr}"],
                 "areas": sorted(areas),
             }
@@ -377,7 +408,7 @@ def main(dry_run: bool = False, verify_budget: int = 0):
     def cached_verify(cand):
         return verdicts.get(cand["id"])
 
-    merged = discover(candidates, load_blocked(), extra, cached_verify)
+    merged = discover(candidates, load_blocked(), extra, cached_verify, core=core)
     new = [v for v in merged if v["id"] not in existing_ids]
     print(f"discovered {len(new)} new verified venues -> {len(merged)} total emerging")
 

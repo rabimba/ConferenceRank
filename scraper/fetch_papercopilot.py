@@ -42,6 +42,8 @@ def cached_get(url: str, name: str, max_age_days: int | None = None) -> str:
                 retry_after = int(r.headers.get("Retry-After", "5"))
                 time.sleep(min(retry_after, 60))
                 continue
+            if r.status_code == 404:
+                r.raise_for_status()
             r.raise_for_status()
             path.write_text(r.text, encoding="utf-8")
             time.sleep(DELAY)
@@ -200,8 +202,9 @@ def strip_tags(s: str) -> str:
 
 
 def main():
+    max_age = int(os.environ.get("PAPERCOPILOT_MAX_AGE_DAYS", "7"))
     print("Fetching index...")
-    idx_html = cached_get(f"{BASE}/statistics/", "index.html")
+    idx_html = cached_get(f"{BASE}/statistics/", "index.html", max_age_days=max_age)
     links = sorted(set(LINK_RE.findall(idx_html)))
     # dedupe by url
     urls = {}
@@ -216,7 +219,7 @@ def main():
     result = {}
     for i, (slug, url) in enumerate(sorted(urls.items()), 1):
         try:
-            html = cached_get(url, f"{slug}.html")
+            html = cached_get(url, f"{slug}.html", max_age_days=max_age)
             recs = parse_venue_full(html)
         except Exception as e:
             print(f"  ! {slug}: {e}")
@@ -225,6 +228,19 @@ def main():
             result[slug] = recs
         if i % 10 == 0:
             print(f"  {i}/{len(urls)} ({len(result)} with data)")
+
+    if OUT.exists():
+        try:
+            prev = json.loads(OUT.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            prev = {}
+        if prev and len(result) < max(1, len(prev) // 2):
+            print(
+                f"Refusing to overwrite {OUT} ({len(prev)} venues) with collapsed result "
+                f"({len(result)} venues — upstream likely bot-blocked)",
+                flush=True,
+            )
+            return
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tmp")

@@ -46,7 +46,9 @@ jobs:
           import json
           confs = json.load(open("conf-rank/src/data/conferences.json"))
           assert len(confs) >= 900, f"conference count collapsed: {len(confs)}"
-          print(f"sanity ok: {len(confs)} venues")
+          pc = json.load(open("scraper/data/papercopilot.json"))
+          assert len(pc) >= 15, f"papercopilot count collapsed: {len(pc)}"
+          print(f"sanity ok: {len(confs)} venues, {len(pc)} papercopilot venues")
           PY
 
       - name: Commit and push changes

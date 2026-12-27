@@ -51,6 +51,8 @@ def test_blocked_removes_existing_entries():
 
 
 def test_workshop_titled_candidates_dropped():
-    ws = dict(COLM, id="or-ws1", acronym="WS1", title="Workshop on Spam Metrics")
-    out = discover([ws], blocked=[], existing=[], verify_fn=lambda c: "dblp:x")
+    ws1 = dict(COLM, id="or-ws1", acronym="WS1", title="Workshop on Spam Metrics")
+    ws2 = dict(COLM, id="or-ws2", acronym="WS2", title="1st Workshop on Validating Social Methods")
+    ws3 = dict(COLM, id="or-ws3", acronym="WS3", title="ACM Workshop on Secure Systems")
+    out = discover([ws1, ws2, ws3], blocked=[], existing=[], verify_fn=lambda c: "dblp:x")
     assert out == []

@@ -39,11 +39,12 @@ import time
 import zipfile
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 
 import requests
 import yaml
 
-from venue_match import acr_from_group_id, norm_acr, resolve_venue
+from venue_match import _dblp_slug, acr_from_group_id, norm_acr, resolve_venue, titles_compatible
 
 D = Path(__file__).parent / "data"
 RAW = D / "raw" / "deadlines"
@@ -74,6 +75,20 @@ OR_DATE_RE = re.compile(
 )
 
 
+# Known hijacked/parked/spam domains that must never be linked as CFP URLs.
+CFP_URL_BLOCKLIST = {
+    "icmr-2025.org",
+    "www.icmr-2025.org",
+}
+
+# Hosts whose HTTP->HTTPS redirect drops the path separator (e.g. acm-stoc.orgstoc2025).
+HTTPS_UPGRADE_HOSTS = {
+    "acm-stoc.org",
+    "www.ifip119.org",
+    "ifip119.org",
+}
+
+
 def clean_deadline_str(val):
     if not val or not isinstance(val, (str, int, float)):
         return None
@@ -81,6 +96,32 @@ def clean_deadline_str(val):
     if val_str.upper() in ("TBD", "TBA", "NONE", "", "N/A"):
         return None
     return val_str
+
+
+def clean_cfp_url(val) -> str | None:
+    """Normalize and validate a CFP URL; drop placeholders, malformed strings, and hijacked domains."""
+    if not val or not isinstance(val, str):
+        return None
+    u = val.strip()
+    if not u or u.upper() in ("TBD", "TBA", "NONE", "N/A", "NULL", "-"):
+        return None
+    # Fix single-slash scheme typos like "https:/www.aic2026.com"
+    u = re.sub(r"^(https?):/([^/])", r"\1://\2", u, flags=re.I)
+    # Prepend https:// for bare domain names like "2026.ewaf.org" or "www.example.org"
+    if not re.match(r"^https?://", u, re.I):
+        if re.match(r"^[a-z0-9][a-z0-9.-]*\.[a-z]{2,}(?:/.*)?$", u, re.I):
+            u = f"https://{u}"
+        else:
+            return None
+    parsed = urlparse(u)
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme not in ("http", "https") or "." not in host:
+        return None
+    if host in CFP_URL_BLOCKLIST:
+        return None
+    if parsed.scheme == "http" and host in HTTPS_UPGRADE_HOSTS:
+        u = "https://" + u[len("http://"):]
+    return u
 
 
 def _parse_deadline_date(s):
@@ -145,7 +186,8 @@ def fetch_ccfddl() -> list[dict]:
         for conf in docs:
             acr = conf.get("title", "")
             full_title = conf.get("description", "") or acr
-            dblp = conf.get("dblp") or None
+            raw_dblp = conf.get("dblp") or None
+            dblp = raw_dblp if (raw_dblp and _dblp_slug(str(raw_dblp))) else None
             areas = conf.get("areas") or []
             for c in conf.get("confs", []):
                 year = c.get("year")
@@ -156,7 +198,7 @@ def fetch_ccfddl() -> list[dict]:
                     "title": full_title, "acronym": acr, "dblp": dblp, "year": year,
                     "timezone": tz, "location": c.get("place") or None,
                     "conference_dates": c.get("date") or None,
-                    "cfp_url": c.get("link") or None,
+                    "cfp_url": clean_cfp_url(c.get("link")),
                     "source": "ccf", "areas": areas,
                 }
                 for t in c.get("timeline", []):
@@ -196,7 +238,7 @@ def fetch_confdeadlines() -> list[dict]:
             "acronym": c.get("name", ""), "dblp": c.get("dblp") or None, "year": year,
             "timezone": "UTC", "location": c.get("place") or None,
             "conference_dates": c.get("date") or None,
-            "cfp_url": c.get("link") or None,
+            "cfp_url": clean_cfp_url(c.get("link")),
             "source": "conference-deadlines", "areas": c.get("areas") or [],
         }
         for i, row in enumerate(rows):
@@ -230,7 +272,8 @@ def fetch_sec() -> list[dict]:
     url = "https://raw.githubusercontent.com/sec-deadlines/sec-deadlines.github.io/master/_data/conferences.yml"
     r = session.get(url, timeout=60)
     r.raise_for_status()
-    docs = yaml.safe_load(r.text)
+    # Upstream occasionally contains literal tabs in YAML values/indentation.
+    docs = yaml.safe_load(re.sub(r"\t+", " ", r.text))
     if not docs or not isinstance(docs, list):
         return []
 
@@ -249,7 +292,7 @@ def fetch_sec() -> list[dict]:
             "timezone": c.get("timezone", "AoE"),
             "location": c.get("place") or None,
             "conference_dates": c.get("date") or None,
-            "cfp_url": c.get("link") or None,
+            "cfp_url": clean_cfp_url(c.get("link")),
             "source": "sec-deadlines", "areas": [],
         }
         for i, d in enumerate(deadlines):
@@ -304,36 +347,65 @@ def fetch_openreview(core, extra_venues) -> list[dict]:
     or_raw = RAW / "openreview"
     or_raw.mkdir(parents=True, exist_ok=True)
 
-    def group_content(gid: str) -> dict | None:
-        """Group content with 7-day file cache (avoids ~400 daily re-fetches)."""
+    def _cache_path(gid: str) -> Path:
         safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", gid)
-        p = or_raw / f"{safe}.json"
+        return or_raw / f"{safe}.json"
+
+    contents: dict[str, dict] = {}
+    uncached: list[str] = []
+    for gid in sorted(matched):
+        p = _cache_path(gid)
         if p.exists() and not os.environ.get("FORCE_FETCH") \
                 and time.time() - p.stat().st_mtime < 7 * 86400:
             try:
-                return json.loads(p.read_text(encoding="utf-8"))
+                contents[gid] = json.loads(p.read_text(encoding="utf-8"))
+                continue
             except json.JSONDecodeError:
                 pass
-        gr = session.get(f"{OPENREVIEW_API}/groups", params={"id": gid}, timeout=30)
-        if gr.status_code == 429:
-            time.sleep(45)
-            gr = session.get(f"{OPENREVIEW_API}/groups", params={"id": gid}, timeout=30)
-        gr.raise_for_status()
-        content = gr.json()["groups"][0]["content"]
-        tmp = p.with_suffix(".tmp")
-        tmp.write_text(json.dumps(content), encoding="utf-8")
-        os.replace(tmp, p)
-        time.sleep(0.3)
-        return content
+        uncached.append(gid)
+
+    # Batch-fetch uncached groups via OpenReview's `ids=` param (chunks of 40)
+    # to avoid 400+ per-group requests and 429 rate-limit drops.
+    BATCH = 40
+    for i in range(0, len(uncached), BATCH):
+        chunk = uncached[i : i + BATCH]
+        for attempt in range(3):
+            try:
+                gr = session.get(
+                    f"{OPENREVIEW_API}/groups",
+                    params={"ids": ",".join(chunk), "limit": len(chunk) + 10},
+                    timeout=30,
+                )
+                if gr.status_code == 429:
+                    wait = int(gr.headers.get("Retry-After", "30"))
+                    time.sleep(min(wait, 60))
+                    continue
+                gr.raise_for_status()
+                for g in gr.json().get("groups") or []:
+                    gid = g.get("id")
+                    if not gid:
+                        continue
+                    c = g.get("content") or {}
+                    contents[gid] = c
+                    p = _cache_path(gid)
+                    tmp = p.with_suffix(".tmp")
+                    tmp.write_text(json.dumps(c), encoding="utf-8")
+                    os.replace(tmp, p)
+                time.sleep(0.5)
+                break
+            except Exception as e:
+                if attempt == 2:
+                    print(f"Warning: OpenReview batch {i // BATCH}: {e}", file=sys.stderr)
+                else:
+                    time.sleep(3 * (attempt + 1))
 
     entries: list[dict] = []
     for gid, venue in sorted(matched.items()):
-        try:
-            content = group_content(gid)
-        except Exception as e:
-            print(f"Warning: OpenReview group {gid}: {e}", file=sys.stderr)
-            continue
+        content = contents.get(gid)
         if content is None:
+            continue
+        or_title = (content.get("title") or {}).get("value") or ""
+        if or_title and not titles_compatible(or_title, venue.get("title", ""), strict=False):
             continue
         date_blob = (content.get("date") or {}).get("value") or ""
         parsed = {}
@@ -356,7 +428,7 @@ def fetch_openreview(core, extra_venues) -> list[dict]:
             "timezone": "UTC",
             "location": (content.get("location") or {}).get("value"),
             "conference_dates": (content.get("start_date") or {}).get("value"),
-            "cfp_url": (content.get("website") or {}).get("value"),
+            "cfp_url": clean_cfp_url((content.get("website") or {}).get("value")),
             "source": "openreview", "areas": [],
         })
         print(f"openreview: {gid} -> {venue['id']} (deadline {ddl})")

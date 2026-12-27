@@ -33,7 +33,19 @@ FOR_CATEGORIES = {
     "0804": "Data Management & Mining",
     "0805": "Distributed Systems & Networks",
     "0806": "Information Systems",
+    "0899": "General & Interdisciplinary CS",
+    "08": "General & Interdisciplinary CS",
 }
+
+
+def fix_mojibake(s: str) -> str:
+    """Repair double-encoded UTF-8 strings from CORE CSV exports (e.g. 'fÃ¼r' -> 'für')."""
+    if not s or ("Ã" not in s and "â€" not in s):
+        return s
+    try:
+        return s.encode("latin-1").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return s
 
 RANK_ORDER = {
     "A*": 1, "A": 2, "B": 3, "Australasian B": 4,
@@ -89,13 +101,74 @@ def _load_required(name: str):
         raise SystemExit(f"{name} is corrupt ({e}) — re-run its fetcher") from e
 
 
-def build_emerging_records(discovered: list[dict], deadlines: dict) -> list[dict]:
+def _combine_stats(acr: str, manual_by_acr, ccf_by_acr, lixin_by_acr, pc_by_acr):
+    def aliased(table: dict, key: str) -> list[dict] | None:
+        hit = table.get(key)
+        if hit:
+            return hit
+        for src, dst in ALIASES.items():
+            other = dst if key == src else src if key == dst else None
+            if other:
+                hit = table.get(other)
+                if hit:
+                    return hit
+        return None
+
+    ms = aliased(manual_by_acr, acr)
+    cc = aliased(ccf_by_acr, acr)
+    lx = aliased(lixin_by_acr, acr)
+    pc_stats = aliased(pc_by_acr, acr)
+
+    by_year = {}
+    sources_used = set()
+    if pc_stats:
+        for s in pc_stats:
+            if s.get("year"):
+                by_year[s["year"]] = s
+        if by_year:
+            sources_used.add("papercopilot")
+    if lx:
+        rows = [s for s in lx if s.get("year")]
+        for s in rows:
+            by_year[s["year"]] = s
+        if rows:
+            sources_used.add("lixin4ever")
+    if cc:
+        rows = [s for s in cc if s.get("year")]
+        for s in rows:
+            by_year[s["year"]] = s
+        if rows:
+            sources_used.add("ccfddl")
+    if ms:
+        rows = [s for s in ms if s.get("year")]
+        for s in rows:
+            by_year[s["year"]] = s
+        if rows:
+            sources_used.add("csconferences/ccf")
+
+    if by_year:
+        all_stats = sorted(by_year.values(), key=lambda r: r["year"])
+        cleaned = clean_stats(all_stats) or None
+        return cleaned, ("+".join(sorted(sources_used)) if cleaned else None)
+    return None, None
+
+
+def build_emerging_records(
+    discovered: list[dict],
+    deadlines: dict,
+    stats_tables: tuple[dict, dict, dict, dict] | None = None,
+) -> list[dict]:
     """Append discovered (emerging) venues to the merged output."""
     out = []
     for dv in discovered:
+        stats, stats_source = (None, None)
+        if stats_tables:
+            acr = norm_acr(dv.get("acronym", ""))
+            if acr:
+                stats, stats_source = _combine_stats(acr, *stats_tables)
         out.append({
             "id": dv["id"],
-            "title": dv.get("title", ""),
+            "title": fix_mojibake(dv.get("title", "")),
             "acronym": dv.get("acronym", ""),
             "rank": "Unranked",
             "for_codes": [],
@@ -103,8 +176,8 @@ def build_emerging_records(discovered: list[dict], deadlines: dict) -> list[dict
             "dblp_url": dv.get("dblp_url"),
             "avg_rating": None,
             "rank_history": [],
-            "stats": None,
-            "stats_source": None,
+            "stats": stats,
+            "stats_source": stats_source,
             "emerging": True,
             "deadlines": deadlines.get(dv["id"]),
         })
@@ -158,33 +231,23 @@ def merge():
     manual_by_acr = {norm_acr(k): v for k, v in manual.items()}
     ccf_by_acr = {norm_acr(k): v for k, v in ccf_rates.items()}
 
-    def aliased(table: dict, acr: str) -> list[dict] | None:
-        """Lookup acr in table, following aliases in both directions."""
-        hit = table.get(acr)
-        if hit:
-            return hit
-        for src, dst in ALIASES.items():
-            other = dst if acr == src else src if acr == dst else None
-            if other:
-                hit = table.get(other)
-                if hit:
-                    return hit
-        return None
-
     def as_float(x):
         try:
             return float(x)
         except (TypeError, ValueError):
             return None
 
+    stats_tables = (manual_by_acr, ccf_by_acr, lixin_by_acr, pc_by_acr)
     out = []
     for v in core:
         acr = norm_acr(v.get("acronym", ""))
+        raw_rank = (v.get("rank") or "").strip()
         rec = {
             "id": v["id"],
-            "title": v["title"],
+            "title": fix_mojibake(v["title"]),
             "acronym": v.get("acronym", ""),
-            "rank": v.get("rank", ""),
+            "rank": raw_rank if raw_rank else "Unranked",
+            "source_edition": v.get("source_edition"),
             "for_codes": v.get("for_codes", []),
             "categories": sorted({FOR_CATEGORIES.get(c, "Other") for c in v.get("for_codes", [])}),
             "dblp_url": v.get("dblp_url"),
@@ -202,50 +265,7 @@ def merge():
 
         # Multi-tier acceptance stats:
         # Priority per year: manual (highest/curated) > ccfddl > lixin > papercopilot
-        ms = aliased(manual_by_acr, acr)
-        cc = aliased(ccf_by_acr, acr)
-        lx = aliased(lixin_by_acr, acr)
-        pc_stats = aliased(pc_by_acr, acr)
-
-        # Combine by year with priority: manual > ccfddl > lixin > pc
-        by_year = {}
-        sources_used = set()
-
-        if pc_stats:
-            for s in pc_stats:
-                if s.get("year"):
-                    by_year[s["year"]] = s
-            if by_year:
-                sources_used.add("papercopilot")
-
-        if lx:
-            rows = [s for s in lx if s.get("year")]
-            for s in rows:
-                by_year[s["year"]] = s
-            if rows:
-                sources_used.add("lixin4ever")
-
-        if cc:
-            rows = [s for s in cc if s.get("year")]
-            for s in rows:
-                by_year[s["year"]] = s
-            if rows:
-                sources_used.add("ccfddl")
-
-        if ms:
-            rows = [s for s in ms if s.get("year")]
-            for s in rows:
-                by_year[s["year"]] = s
-            if rows:
-                sources_used.add("csconferences/ccf")
-
-        if by_year:
-            all_stats = sorted(by_year.values(), key=lambda r: r["year"])
-            rec["stats"] = clean_stats(all_stats) or None
-            rec["stats_source"] = "+".join(sorted(sources_used)) if rec["stats"] else None
-        else:
-            rec["stats"] = None
-            rec["stats_source"] = None
+        rec["stats"], rec["stats_source"] = _combine_stats(acr, *stats_tables)
 
         oa_data = oa.get(v["id"])
         if oa_data:
@@ -260,7 +280,7 @@ def merge():
         rec["deadlines"] = deadlines.get(v["id"])
         out.append(rec)
 
-    out.extend(build_emerging_records(discovered, deadlines))
+    out.extend(build_emerging_records(discovered, deadlines, stats_tables=stats_tables))
 
     # sanity
     n_stats = sum(1 for r in out if r["stats"])

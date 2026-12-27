@@ -4,7 +4,7 @@ import zipfile
 import pytest
 import requests
 
-from fetch_deadlines import build_deadlines, canonicalize, run_adapters, collect_accept_rates
+from fetch_deadlines import build_deadlines, canonicalize, clean_cfp_url, run_adapters, collect_accept_rates
 
 CORE = [
     {"id": "52", "acronym": "FSE", "title": "ACM International Conference on the Foundations of Software Engineering", "rank": "A*", "dblp_url": "https://dblp.org/db/conf/sigsoft/fse"},
@@ -72,3 +72,12 @@ def test_accept_rates_parsed(tmp_path):
     assert rows[0]["accepted"] == 4167
     assert rows[0]["submitted"] == 23680
     assert rows[0]["rate"] == pytest.approx(17.597, rel=1e-3)
+
+
+def test_clean_cfp_url():
+    assert clean_cfp_url("TBD") is None
+    assert clean_cfp_url("https://www.icmr-2025.org/") is None  # hijacked casino domain
+    assert clean_cfp_url("https:/www.aic2026.com") == "https://www.aic2026.com"
+    assert clean_cfp_url("2026.ewaf.org") == "https://2026.ewaf.org"
+    assert clean_cfp_url("http://acm-stoc.org/stoc2025/") == "https://acm-stoc.org/stoc2025/"
+    assert clean_cfp_url("https://cvpr.thecvf.com/") == "https://cvpr.thecvf.com/"

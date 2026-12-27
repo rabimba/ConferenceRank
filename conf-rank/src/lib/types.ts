@@ -56,6 +56,7 @@ export interface Conference {
   title: string;
   acronym: string;
   rank: string;
+  source_edition?: string | null;
   for_codes: string[];
   categories: string[];
   dblp_url?: string | null;
