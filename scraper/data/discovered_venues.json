@@ -1123,6 +1123,24 @@
     "emerging": true
   },
   {
+    "id": "or-brace",
+    "title": "Brussels Research on AI Capabilities and Evaluation",
+    "acronym": "BRACE",
+    "rank": "Unranked",
+    "for_codes": [],
+    "categories": [
+      "General & Interdisciplinary CS"
+    ],
+    "dblp_url": null,
+    "website": "https://integrated-intelligence-lab.github.io/brace-2027/",
+    "evidence": [
+      "openreview-verified:VUB.be/BRACE/2027/Conference",
+      "openreview-year:VUB.be/BRACE/2027/Conference",
+      "openreview:VUB.be/BRACE/2027/Conference"
+    ],
+    "emerging": true
+  },
+  {
     "id": "or-caisc",
     "title": "Conference For AI Scientists",
     "acronym": "CAISc",
