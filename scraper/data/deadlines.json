@@ -12420,9 +12420,21 @@
       "abstract_deadline": null,
       "paper_deadline": "2026-09-30 23:59:59",
       "notification_date": null,
-      "timezone": "AoE",
+      "timezone": "UTC",
       "location": "Kuala Lumpur, Malaysia",
       "conference_dates": "December 27-30, 2026",
+      "cfp_url": "https://ieee-ai-for-science.org/2026/ispa/",
+      "source": "conference-deadlines"
+    },
+    {
+      "cycle": null,
+      "year": 2026,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-10-15 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Kuala Lumpur, Malaysia",
+      "conference_dates": "December 27-31, 2026",
       "cfp_url": "https://ieee-ai-for-science.org/2026/ispa/",
       "source": "ccf"
     }
@@ -12487,6 +12499,18 @@
       "timezone": "AoE",
       "location": "Grand Hyatt San Antonio Riverwalk, TX, USA",
       "conference_dates": "October 11-16, 2026",
+      "cfp_url": "https://www.itctestweek.org/",
+      "source": "ccf"
+    },
+    {
+      "cycle": null,
+      "year": 2027,
+      "abstract_deadline": "2027-03-05 23:59:59",
+      "paper_deadline": "2027-04-09 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+      "conference_dates": "October 10-15, 2027",
       "cfp_url": "https://www.itctestweek.org/",
       "source": "ccf"
     }
@@ -20120,6 +20144,18 @@
       "location": "TBD",
       "conference_dates": "Jul 27-30, 2026",
       "cfp_url": "https://jointcloud.cloud",
+      "source": "ccf"
+    },
+    {
+      "cycle": "Regular research papers",
+      "year": 2027,
+      "abstract_deadline": "2027-01-25 23:59:59",
+      "paper_deadline": "2027-02-01 23:59:59",
+      "notification_date": null,
+      "timezone": "AoE",
+      "location": "Oxford Brookes University, Oxford, UK",
+      "conference_dates": "June 8-11, 2027",
+      "cfp_url": "https://ieee-cisose-congress.org/2027/jcc/",
       "source": "ccf"
     }
   ],
