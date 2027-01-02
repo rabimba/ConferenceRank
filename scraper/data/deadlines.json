@@ -3955,18 +3955,6 @@
       "source": "ccf"
     },
     {
-      "cycle": "Schedule for TCHES Volume 2027/3",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-01-15 23:59:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Canc\u00fan, Mexico",
-      "conference_dates": "September 6 - 9, 2027",
-      "cfp_url": "https://ches.iacr.org/2027/",
-      "source": "conference-deadlines"
-    },
-    {
       "cycle": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)",
       "year": 2027,
       "abstract_deadline": null,
@@ -3977,18 +3965,6 @@
       "conference_dates": "September 6 - 9, 2027",
       "cfp_url": "https://ches.iacr.org/2027/",
       "source": "ccf"
-    },
-    {
-      "cycle": "Schedule for TCHES Volume 2027/4",
-      "year": 2027,
-      "abstract_deadline": null,
-      "paper_deadline": "2027-04-15 23:59:59",
-      "notification_date": null,
-      "timezone": "UTC",
-      "location": "Canc\u00fan, Mexico",
-      "conference_dates": "September 6 - 9, 2027",
-      "cfp_url": "https://ches.iacr.org/2027/",
-      "source": "conference-deadlines"
     }
   ],
   "1932": [
